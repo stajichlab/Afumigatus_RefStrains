@@ -1,0 +1,37 @@
+# antiSMASH-only BFD run for the 16 A. fumigatus strains. input/gff3 has ONE transcript per gene
+# (scripts/prune_gff_one_transcript.py) because antiSMASH stops on CDS features with the same location.
+pipeline: BFD
+n_test: 0
+run_setup: false
+skip_merge: false
+merge_all: false
+run_build_duckdb: false
+run_antismash: true
+run_pfam: false
+run_cazy: false
+run_cazy_cgc: false
+run_merops: false
+run_swissprot: false
+run_swissprot_annot: false
+run_signalp: false
+run_tmhmm: false
+run_targetp: false
+run_deeploc: false
+run_idp: false
+run_wolfpsort: false
+run_predgpi: false
+run_eggnog: false
+run_phobius: false
+run_deeptmhmm: false
+run_tcdb: false
+run_tf: false
+run_trnascan: false
+run_infernal: false
+run_busco_genome: false
+run_busco_pep: false
+run_asm_stats: false
+run_telomeres: false
+run_aa_freq: false
+run_codon_freq: false
+run_intergenic: false
+run_gene_stats: false

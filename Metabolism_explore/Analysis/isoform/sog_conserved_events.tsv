@@ -1,0 +1,264 @@
+SOG	event	pfam	n_strains	strains	pangenome_class	KO	swissprot
+SOG001537.OG0001388	lost	PRP1_N	12	47_4,ATCC_13073,ATCC_42202,ATCC_46645,B5233,H237,S02_30,TP9,W72310,eAF1023,eAF1436,eAF1560	core	K12855	Pre-mRNA-splicing factor prp1
+SOG002537.OG0002385	lost	Frag1	11	47_4,ATCC_13073,ATCC_42202,ATCC_46645,B5233,D141,S02_30,TP9,eAF1023,eAF1090,eAF1560	core	K23552	Protein cwh43
+SOG005801.OG0005646	lost	DUF1604	11	47_4,ATCC_13073,ATCC_42202,ATCC_46645,D141,H237,S02_30,TP9,W72310,eAF1023,eAF1090	core	K13123	G patch domain-containing protein 1
+SOG008748.OG0008589	lost	F-box	11	47_4,ATCC_13073,B5233,D141,H237,S02_30,TP9,W72310,eAF1023,eAF1436,eAF1560	softcore	K10301	F-box only protein 21
+SOG008748.OG0008589	lost	F-box-like	11	47_4,ATCC_13073,B5233,D141,H237,S02_30,TP9,W72310,eAF1023,eAF1436,eAF1560	softcore	K10301	F-box only protein 21
+SOG007652.OG0007497	lost	NAD_binding_8	11	47_10,47_4,ATCC_13073,ATCC_42202,ATCC_46645,B5233,H237,S02_30,TP9,W72310,eAF1560	core	K03379	FAD-binding monooxygenase ktnD
+SOG004188.OG0004034	lost	SUZ-C	10	47_10,47_4,ATCC_13073,ATCC_42202,ATCC_46645,B5233,H237,S02_30,TP9,W72310	core		RNA-binding post-transcriptional regulator cip2
+SOG003458.OG0003304	gained	WD40	10	47_10,47_4,ATCC_13073,ATCC_42202,B5233,TP9,W72310,eAF1023,eAF1090,eAF1436	core	K17908	Autophagy-related protein 18
+SOG007736.OG0007581	lost	LEA-2L_5	10	47_10,47_4,ATCC_13073,ATCC_46645,B5233,H237,S02_30,TP9,eAF1090,eAF1436	core		
+SOG008036.OG0007881	lost	PHD_4	10	47_10,ATCC_42202,ATCC_46645,B5233,D141,TP9,W72310,eAF1023,eAF1436,eAF1560	core	K11306,K11378	Histone acetyltransferase mst2
+SOG003458.OG0003304	gained	BCAS3_WD40	10	47_10,47_4,ATCC_13073,ATCC_42202,B5233,TP9,W72310,eAF1023,eAF1090,eAF1436	core	K17908	Autophagy-related protein 18
+SOG002823.OG0002670	lost	Zn_clus	10	47_4,ATCC_13073,B5233,H237,S02_30,TP9,eAF1023,eAF1090,eAF1436,eAF1560	core	K09242	Regulatory protein LEU3
+SOG007061.OG0006906	lost	GED	10	47_10,ATCC_13073,ATCC_42202,B5233,D141,H237,S02_30,W72310,eAF1436,eAF1560	core		Interferon-induced GTP-binding protein Mx1
+SOG000218.OG0000107	lost	Biotin_carb_N	9	47_4,ATCC_13073,ATCC_46645,B5233,D141,eAF1023,eAF1090,eAF1436,eAF1560	core	K01968	Methylcrotonoyl-CoA carboxylase subunit alpha, mitochondrial
+SOG006912.OG0006757	lost	Zn_clus	9	47_10,47_4,ATCC_13073,ATCC_42202,ATCC_46645,B5233,S02_30,W72310,eAF1436	core		Probable sucrose utilization protein SUC1
+SOG000353.OG0000211	lost	Cation_ATPase_N	9	ATCC_13073,ATCC_46645,B5233,D141,TP9,eAF1023,eAF1090,eAF1436,eAF1560	core	K01536	Sodium/potassium exporting P-type ATPase 2
+SOG005592.OG0005437	lost	SGF29_Tudor	9	47_10,ATCC_13073,ATCC_42202,ATCC_46645,B5233,S02_30,TP9,W72310,eAF1560	core	K11364	SAGA complex subunit Sgf29
+SOG001974.OG0001822	lost	SH3_9	8	47_10,47_4,ATCC_13073,ATCC_42202,ATCC_46645,S02_30,eAF1090,eAF1436	core	K20121	Protein BZZ1
+SOG001974.OG0001822	lost	FCH	8	47_10,47_4,ATCC_13073,ATCC_42202,ATCC_46645,B5233,H237,S02_30	core	K20121	Protein BZZ1
+SOG001974.OG0001822	lost	SH3_1	8	47_10,47_4,ATCC_13073,ATCC_42202,ATCC_46645,S02_30,eAF1090,eAF1436	core	K20121	Protein BZZ1
+SOG006049.OG0005894	lost	Ctf4_C	8	47_10,ATCC_13073,ATCC_42202,ATCC_46645,B5233,D141,S02_30,TP9	core	K11274	Minichromosome loss protein 1
+SOG005352.OG0005197	lost	Zn_clus	8	47_10,47_4,B5233,D141,TP9,W72310,eAF1090,eAF1560	core	K01868	Nitrogen assimilation transcription factor nirA
+SOG003721.OG0003567	lost	UBA_4	8	47_4,ATCC_13073,ATCC_42202,B5233,TP9,eAF1090,eAF1436,eAF1560	core		
+SOG005666.OG0005511	lost	TRAPPC10_C	8	47_4,ATCC_13073,ATCC_46645,S02_30,TP9,W72310,eAF1023,eAF1090	core	K20307	Trafficking protein particle complex subunit 10
+SOG008095.OG0007940	lost	PSF3_N	8	47_10,ATCC_13073,ATCC_42202,B5233,S02_30,TP9,eAF1090,eAF1560	core	K10734	DNA replication complex GINS protein psf3
+SOG002570.OG0002418	lost	Zn_clus	8	47_4,ATCC_13073,H237,TP9,eAF1023,eAF1090,eAF1436,eAF1560	core		Transcription factor opdR
+SOG003758.OG0003604	lost	Creatinase_N	7	47_10,47_4,ATCC_13073,ATCC_46645,B5233,TP9,W72310	core	K01262	Probable Xaa-Pro aminopeptidase P
+SOG006628.OG0006473	lost	Pyr_redox_2	7	47_10,ATCC_42202,ATCC_46645,B5233,H237,S02_30,eAF1560	core		FAD-dependent monooxygenase rstn6
+SOG001837.OG0001685	lost	Zn_clus	7	ATCC_13073,ATCC_42202,ATCC_46645,D141,TP9,W72310,eAF1560	core		ABC-transporter-regulating transcription factor
+SOG001919.OG0001767	lost	RRM_occluded	7	47_4,ATCC_13073,ATCC_42202,B5233,D141,H237,W72310	core	K22611	U4/U6 snRNA-associated-splicing factor prp24
+SOG004986.OG0004831	lost	Pyr_redox_2	7	47_4,B5233,D141,H237,S02_30,TP9,W72310	core		Monooxygenase AgnR1
+SOG005669.OG0005514	lost	3Beta_HSD	7	47_4,ATCC_13073,B5233,D141,TP9,eAF1090,eAF1560	core		Reductase efuL
+SOG001665.OG0001516	gained	MMR_HSR1	7	47_4,ATCC_13073,ATCC_46645,B5233,H237,S02_30,eAF1436	core	K12595,K14416	HBS1-like protein
+SOG001665.OG0001516	lost	HBS1_N	7	47_4,ATCC_13073,ATCC_46645,B5233,H237,S02_30,eAF1436	core	K12595,K14416	HBS1-like protein
+SOG005669.OG0005514	lost	NAD_binding_10	7	47_4,ATCC_13073,B5233,D141,TP9,eAF1090,eAF1560	core		Reductase efuL
+SOG005669.OG0005514	lost	Epimerase	7	47_4,ATCC_13073,B5233,D141,TP9,eAF1090,eAF1560	core		Reductase efuL
+SOG005252.OG0005097	lost	Zn_clus	7	47_4,ATCC_13073,ATCC_42202,W72310,eAF1023,eAF1436,eAF1560	core		
+SOG005996.OG0005841	lost	Glyco_hydro127C	7	47_10,47_4,ATCC_13073,B5233,S02_30,W72310,eAF1023	core	K09955	Non-reducing end beta-L-arabinofuranosidase
+SOG006307.OG0006152	lost	tRNA_anti-codon	7	47_10,47_4,ATCC_13073,ATCC_42202,H237,S02_30,TP9	core	K04567	Lysine--tRNA ligase
+SOG001643.OG0001494	lost	Ubie_methyltran	7	47_10,ATCC_13073,ATCC_42202,B5233,H237,TP9,eAF1436	core		Methyltransferase pytC
+SOG001643.OG0001494	lost	Methyltransf_31	7	47_10,ATCC_13073,ATCC_42202,B5233,H237,TP9,eAF1436	core		Methyltransferase pytC
+SOG000394.OG0000247	lost	STAS	7	47_10,47_4,ATCC_42202,H237,S02_30,TP9,W72310	core		Putative sulfate transporter YPR003C
+SOG001643.OG0001494	lost	Methyltransf_12	7	47_10,ATCC_13073,ATCC_42202,B5233,H237,TP9,eAF1436	core		Methyltransferase pytC
+SOG003695.OG0003541	lost	zf-C3H1	6	ATCC_46645,B5233,W72310,eAF1023,eAF1090,eAF1560	core		NURS complex subunit red1
+SOG004691.OG0004537	lost	KTI12	6	47_10,47_4,ATCC_46645,B5233,H237,S02_30	core	K19029	Fructose-2,6-bisphosphatase
+SOG007642.OG0007487	lost	PEX18_PEX21_C	6	47_10,47_4,ATCC_46645,B5233,D141,H237	core		Peroxisome biogenesis protein 20
+SOG004689.OG0004535	lost	zf-Vps39_C	6	47_10,ATCC_46645,B5233,H237,S02_30,eAF1023	core	K20183	Vacuolar morphogenesis protein 6
+SOG003348.OG0003194	lost	NAD_kinase_C	6	47_10,B5233,D141,H237,S02_30,TP9	core	K00858	NAD(+) kinase
+SOG007678.OG0007523	lost	NAD_binding_8	6	47_4,ATCC_13073,ATCC_46645,B5233,eAF1090,eAF1436	softcore		
+SOG002012.OG0001860	lost	DIOX_N	6	47_4,B5233,H237,eAF1023,eAF1090,eAF1436	core		2-oxoglutarate-dependent dioxygenase frbJ
+SOG002010.OG0001858	gained	NAD_binding_8	6	ATCC_13073,ATCC_42202,B5233,D141,TP9,eAF1436	core		Salicylate hydroxylase
+SOG008315.OG0008160	lost	Dynamin_N	6	47_4,B5233,D141,H237,S02_30,eAF1436	core		Phragmoplastin DRP1E
+SOG002892.OG0002739	lost	TMD_POM152	6	47_10,47_4,ATCC_46645,B5233,S02_30,TP9	core	K18725	Nucleoporin POM152
+SOG000701.OG0000552	lost	Snx8_BAR_dom	6	B5233,H237,S02_30,W72310,eAF1090,eAF1436	core	K17922	Sorting nexin mvp1
+SOG008160.OG0008005	gained	PSF1_C	5	47_4,ATCC_13073,ATCC_42202,D141,eAF1090	core	K10732	DNA replication complex GINS protein psf1
+SOG000455.OG0000307	lost	GFO_IDH_MocA	5	47_10,ATCC_13073,D141,S02_30,TP9	core	K16044	Uncharacterized oxidoreductase C115.03
+SOG006494.OG0006339	lost	Zn_clus	5	47_4,ATCC_13073,eAF1023,eAF1436,eAF1560	core		Zn(2)-C6 fungal-type transcription factor
+SOG007980.OG0007825	lost	PhoLip_ATPase_N	5	ATCC_13073,ATCC_42202,ATCC_46645,W72310,eAF1560	core	K01509,K01530	Probable phospholipid-transporting ATPase DNF3
+SOG000710.OG0000561	lost	UBA_8	5	47_4,ATCC_42202,eAF1090,eAF1436,eAF1560	core	K17822	Defective in cullin neddylation protein 1
+SOG000710.OG0000561	lost	UBA_4	5	47_4,ATCC_42202,eAF1090,eAF1436,eAF1560	core	K17822	Defective in cullin neddylation protein 1
+SOG008523.OG0008368	lost	AA_permease	5	47_4,ATCC_13073,D141,H237,eAF1560	core	K09885	GABA-specific permease
+SOG005806.OG0005651	lost	Zn_clus	5	B5233,TP9,eAF1023,eAF1090,eAF1436	core	K09241	Regulatory protein GAL4
+SOG000439.OG0000291	lost	KR	5	ATCC_42202,ATCC_46645,B5233,H237,TP9	core		Short-chain dehydrogenase/reductase rusB
+SOG006248.OG0006093	lost	RRM_9	5	B5233,eAF1023,eAF1090,eAF1436,eAF1560	core	K14284	mRNA export factor mex67
+SOG003447.OG0003293	lost	DSRM_2	5	ATCC_42202,eAF1023,eAF1090,eAF1436,eAF1560	core	K11592	Dicer-like protein 1 / Endoribonuclease dcl1 / ATP-dependent helicase dcl1
+SOG007106.OG0006951	lost	Mad3_BUB1_I	5	ATCC_46645,D141,TP9,eAF1023,eAF1090	core	K02178,K06680	Spindle assembly checkpoint serine/threonine-protein kinase bub1
+SOG005412.OG0005257	lost	Abhydrolase_1	5	ATCC_42202,H237,S02_30,eAF1090,eAF1436	core	K00641	Probable esterase Cgl0839
+SOG005818.OG0005663	lost	Cation_ATPase_C	5	47_4,ATCC_42202,B5233,H237,TP9	core	K01537	Calcium-transporting ATPase 2
+SOG005564.OG0005409	lost	KIX_2	5	ATCC_42202,TP9,eAF1023,eAF1090,eAF1436	core	K06667,K07760	Cyclin-dependent kinase 2
+SOG002288.OG0002136	lost	Cir_N	4	W72310,eAF1023,eAF1090,eAF1560	core		
+SOG004062.OG0003908	lost	Helicase_C_3	4	W72310,eAF1023,eAF1090,eAF1436	core	K10843	General transcription and DNA repair factor IIH helicase/translocase subunit XPB/SSL2
+SOG000652.OG0000503	lost	Zn_clus	4	TP9,eAF1023,eAF1436,eAF1560	core		Zn(2)-C6 fungal-type transcription factor pigI
+SOG001704.OG0001555	lost	zf-CHY	4	H237,eAF1090,eAF1436,eAF1560	core		Uncharacterized protein C18H10.09
+SOG004008.OG0003854	lost	ADH_N	4	47_4,H237,W72310,eAF1560	core		Zinc-type alcohol dehydrogenase-like protein C1198.01
+SOG001547.OG0001398	lost	RRM_5	4	47_10,47_4,ATCC_42202,ATCC_46645	core	K12833	Splicing factor 3B subunit 6-like protein
+SOG001602.OG0001453	lost	Zn_clus	4	47_10,47_4,S02_30,eAF1023	core	K09248	Uncharacterized transcriptional regulatory protein C3C7.04
+SOG009326.OG0009153	gained	AAA_11	4	ATCC_13073,ATCC_42202,B5233,eAF1090	shell	K10756	Replication factor C subunit 3
+SOG008927.OG0008763	lost	Zn_clus	4	ATCC_42202,eAF1023,eAF1090,eAF1436	softcore		Cutinase transcription factor 1 alpha
+SOG004759.OG0004605	lost	NAD_binding_8	4	ATCC_42202,eAF1023,eAF1090,eAF1560	core	K00306	Peroxisomal sarcosine oxidase 1
+SOG005507.OG0005352	lost	Dioxygenase_N	4	ATCC_42202,S02_30,eAF1023,eAF1436	core	K04098	Intradiol ring-cleavage dioxygenase hqdA
+SOG005610.OG0005455	lost	AMP-binding_C	4	ATCC_42202,W72310,eAF1436,eAF1560	core	K01904	Probable CoA ligase CCL7
+SOG007724.OG0007569	lost	DSPc	4	ATCC_46645,H237,S02_30,eAF1090	core	K14819	Tyrosine-protein phosphatase yvh1
+SOG000488.OG0000340	lost	Zn_clus	4	B5233,S02_30,TP9,eAF1023	core		Acriflavine sensitivity control protein acr-2
+SOG003979.OG0003825	lost	CID	4	ATCC_46645,H237,S02_30,W72310	core	K15560	Rpb7-binding protein seb1
+SOG007724.OG0007569	lost	Init_tRNA_PT	4	ATCC_46645,H237,S02_30,eAF1090	core	K14819	Tyrosine-protein phosphatase yvh1
+SOG003114.OG0002960	lost	Abhydrolase_4	4	47_10,S02_30,eAF1023,eAF1560	core		Serine protease Hip1
+SOG001760.OG0001608	lost	NUDIX	4	47_10,ATCC_42202,D141,H237	core	K13355	Putative nudix hydrolase 7
+SOG001760.OG0001608	lost	NUDT19_Nudix	4	47_10,ATCC_42202,D141,H237	core	K13355	Putative nudix hydrolase 7
+SOG008989.OG0008825	lost	DUF8340	4	47_4,ATCC_46645,S02_30,eAF1436	softcore		Heat shock 70 kDa protein 12A
+SOG007357.OG0007202	lost	AMP-binding_C	4	47_4,ATCC_42202,ATCC_46645,TP9	core	K18660	Malonate--CoA ligase ACSF3, mitochondrial
+SOG009408.OG0009231	lost	Zn_clus	4	ATCC_13073,B5233,eAF1090,eAF1436	shell		Zn(2)-C6 fungal-type transcription factor afumD
+SOG010071.OG0009821	lost	zf-RING_2	4	ATCC_13073,ATCC_46645,B5233,eAF1090	shell		E3 ubiquitin-protein ligase RHA2A
+SOG008050.OG0007895	lost	AMP-binding_C	4	ATCC_13073,S02_30,TP9,eAF1436	core	K01895	Acetyl-coenzyme A synthetase
+SOG000356.OG0000214	lost	cNMP_binding	4	ATCC_13073,ATCC_42202,ATCC_46645,eAF1436	core	K03321	Vacuolar basic amino acid transporter vsb1
+SOG000356.OG0000214	lost	STAS	4	ATCC_13073,ATCC_42202,ATCC_46645,eAF1436	core	K03321	Vacuolar basic amino acid transporter vsb1
+SOG009326.OG0009153	lost	Rep_fac_C	4	ATCC_13073,ATCC_42202,B5233,eAF1090	shell	K10756	Replication factor C subunit 3
+SOG007699.OG0007544	gained	LRR_5	4	ATCC_13073,ATCC_46645,W72310,eAF1436	core		Protein ecm33
+SOG007367.OG0007212	lost	Zn_clus	4	ATCC_13073,B5233,eAF1436,eAF1560	core		Transcription factor FBD3
+SOG000205.OG0000097	lost	Aconitase_C	4	47_4,ATCC_42202,H237,eAF1023	core		Putative aconitate hydratase
+SOG003457.OG0003303	lost	LCM	4	47_4,eAF1090,eAF1436,eAF1560	core	K15451	tRNA wybutosine-synthesizing protein 4
+SOG003957.OG0003803	lost	Seryl_tRNA_N	4	47_10,ATCC_13073,H237,S02_30	core	K01875	Serine--tRNA ligase, cytoplasmic
+SOG001256.OG0001107	gained	ResIII	4	eAF1023,eAF1090,eAF1436,eAF1560	core	K12823	ATP-dependent RNA helicase dbp2
+SOG008704.OG0008545	lost	Zn_ribbon_TFIIS	4	47_4,B5233,H237,eAF1090	softcore	K03017	DNA-directed RNA polymerase II subunit RPB9
+SOG007145.OG0006990	lost	FKBP_C	4	47_10,47_4,ATCC_13073,ATCC_46645	core	K14826	FK506-binding protein 4
+SOG000223.OG0000111	lost	Zn_clus	4	47_10,ATCC_46645,S02_30,TP9	core		
+SOG007904.OG0007749	lost	Thioredoxin	4	47_10,ATCC_46645,TP9,eAF1023	core	K03671	Thioredoxin-like protein 1
+SOG009349.OG0009175	lost	Peptidase_C48	4	47_10,ATCC_46645,S02_30,eAF1090	shell		
+SOG005030.OG0004875	lost	Rad17	4	47_10,H237,S02_30,W72310	core	K06662	Cell cycle checkpoint protein RAD17
+SOG008073.OG0007918	lost	Shikimate_DH	3	47_10,H237,eAF1090	core	K00293,K00797	Saccharopine dehydrogenase [NADP(+), L-glutamate-forming]
+SOG008073.OG0007918	lost	Sacchrp_dh_NADP	3	47_10,H237,eAF1090	core	K00293,K00797	Saccharopine dehydrogenase [NADP(+), L-glutamate-forming]
+SOG007904.OG0007749	lost	Thioredoxin_2	3	47_10,ATCC_46645,TP9	core	K03671	Thioredoxin-like protein 1
+SOG008728.OG0008569	lost	Methyltransf_11	3	47_10,S02_30,TP9	softcore		Methyltransferase pytC
+SOG004893.OG0004738	lost	Sel1	3	eAF1023,eAF1436,eAF1560	core	K07126	
+SOG004295.OG0004141	lost	Zn_clus	3	eAF1023,eAF1090,eAF1560	shell		
+SOG001441.OG0001292	lost	PH	3	eAF1023,eAF1436,eAF1560	core		Bud site selection protein BUD4
+SOG006912.OG0006757	gained	Zn_clus	3	eAF1023,eAF1090,eAF1560	core		Probable sucrose utilization protein SUC1
+SOG006624.OG0006469	lost	Fungal_trans	3	ATCC_42202,ATCC_46645,TP9	core		Notoamide biosynthesis transcriptional activator notL'
+SOG009009.OG0008845	lost	GST_N_2	3	ATCC_46645,eAF1023,eAF1090	softcore	K00799	Glutathione S-transferase U2
+SOG009326.OG0009153	gained	Rad17	3	ATCC_13073,ATCC_42202,eAF1090	shell	K10756	Replication factor C subunit 3
+SOG003422.OG0003268	lost	BRCT_2	3	47_4,eAF1023,eAF1436	core	K10777	DNA ligase 4
+SOG003422.OG0003268	lost	BRCT	3	47_4,eAF1023,eAF1436	core	K10777	DNA ligase 4
+SOG003465.OG0003311	lost	SPX	3	47_4,ATCC_46645,eAF1023	core	K18696	Glycerophosphocholine phosphodiesterase GDE1
+SOG003422.OG0003268	lost	DNA_ligase_IV	3	47_4,eAF1023,eAF1436	core	K10777	DNA ligase 4
+SOG003617.OG0003463	gained	CorA	3	47_4,ATCC_42202,B5233	core		Notoamide biosynthesis cluster protein M'
+SOG000929.OG0000780	lost	Pkinase	3	ATCC_13073,ATCC_42202,ATCC_46645	core		Aurora kinase A
+SOG003969.OG0003815	lost	C1_4	3	ATCC_13073,B5233,eAF1560	core	K03142	General transcription and DNA repair factor IIH subunit ssl1
+SOG007044.OG0006889	lost	PK_C	3	ATCC_13073,ATCC_46645,eAF1023	core	K00873	Pyruvate kinase
+SOG002771.OG0002618	lost	RS4NT	3	47_4,ATCC_42202,W72310	core	K02987	Small ribosomal subunit protein eS4A
+SOG001379.OG0001230	lost	OB_NTP_bind	3	47_4,ATCC_13073,eAF1023	core	K12818,K14781,K17820	Probable ATP-dependent RNA helicase prh1
+SOG007948.OG0007793	lost	Zn_clus	3	eAF1090,eAF1436,eAF1560	core		Zn(2)-C6 fungal-type transcription factor FTF1c
+SOG004324.OG0004170	lost	Zn_clus	3	eAF1090,eAF1436,eAF1560	core		
+SOG008487.OG0008332	lost	Metallophos	3	eAF1090,eAF1436,eAF1560	core	K08077	Trifunctional nucleotide phosphoesterase protein YfkN / 2',3'-cyclic-nucleotide 2'-phosphodiesterase/3'-nucleotidase / 5'-nucleotidase
+SOG006334.OG0006179	lost	Zn_clus	3	eAF1090,eAF1436,eAF1560	core		Transcription factor FUP7
+SOG002907.OG0002754	lost	R3H	3	eAF1090,eAF1436,eAF1560	core		Protein SQS1
+SOG002907.OG0002754	lost	G-patch	3	eAF1090,eAF1436,eAF1560	core		Protein SQS1
+SOG000732.OG0000583	lost	Peptidase_M24	3	S02_30,TP9,eAF1560	core	K01265	Curved DNA-binding protein
+SOG005281.OG0005126	lost	NSUN5_N	3	eAF1023,eAF1090,eAF1436	core	K15264	25S rRNA (cytosine-C(5))-methyltransferase rcm1
+SOG002414.OG0002262	lost	TPP_enzyme_N	3	47_10,ATCC_42202,S02_30	core	K01568	Pyruvate decarboxylase
+SOG009009.OG0008845	lost	GST_N_3	3	ATCC_46645,eAF1023,eAF1090	softcore	K00799	Glutathione S-transferase U2
+SOG005166.OG0005011	lost	ATEG07667_C	3	ATCC_46645,eAF1023,eAF1560	core		Transcription factor opdL
+SOG001238.OG0001089	lost	ADH_N	3	ATCC_46645,S02_30,eAF1436	core	K13953	Alcohol dehydrogenase
+SOG009009.OG0008845	lost	GST_N	3	ATCC_46645,eAF1023,eAF1090	softcore	K00799	Glutathione S-transferase U2
+SOG000929.OG0000780	lost	PK_Tyr_Ser-Thr	3	ATCC_13073,ATCC_42202,ATCC_46645	core		Aurora kinase A
+SOG008907.OG0008743	lost	CIAPIN1	3	ATCC_13073,ATCC_46645,B5233	softcore	K22746	Fe-S cluster assembly protein dre2
+SOG008728.OG0008569	lost	Methyltransf_25	3	47_10,S02_30,TP9	softcore		Methyltransferase pytC
+SOG009780.OG0009555	lost	TRI12	3	47_10,H237,S02_30	shell		MFS-type transporter FPY5
+SOG008661.OG0008506	lost	AAA_lid_3	3	47_4,ATCC_13073,ATCC_42202	core	K14575	ATPase family gene 2 protein
+SOG004440.OG0004286	gained	ODF2_C	3	H237,S02_30,TP9	core		
+SOG006402.OG0006247	lost	Zn_clus	3	B5233,eAF1023,eAF1560	core	K21546	C6 finger domain transcription factor tcpZ
+SOG004745.OG0004591	lost	Zn_clus	2	eAF1023,eAF1560	core	K01620	Zinc cluster transcription factor ZCF38
+SOG005162.OG0005007	lost	Acyl-CoA_dh_N	2	eAF1023,eAF1436	core		Dibenzothiophene monooxygenase
+SOG004715.OG0004561	gained	TRI12	2	47_10,eAF1436	core	K08197	Siderophore iron transporter 1
+SOG004375.OG0004221	lost	DnaJ	2	47_10,TP9	core		DnaJ-like protein 1
+SOG010211.OG0009956	lost	ZBED1_RNase-like	2	47_10,S02_30	shell		Putative transcriptional regulator tpeD
+SOG004751.OG0004597	lost	Goodbye	2	eAF1023,eAF1560	core		Vegetative incompatibility protein HET-E-1
+SOG008652.OG0008497	lost	ECM10	2	eAF1023,eAF1560	core		
+SOG007911.OG0007756	lost	SET	2	eAF1023,eAF1436	core		SET domain-containing protein SNOG_11806
+SOG000217.OG0000106	lost	ABC_membrane	2	eAF1023,eAF1090	core		ABC multidrug transporter B
+SOG003447.OG0003293	lost	ResIII	2	eAF1023,eAF1560	core	K11592	Dicer-like protein 1 / Endoribonuclease dcl1 / ATP-dependent helicase dcl1
+SOG001128.OG0000979	lost	Zn_clus	2	eAF1023,eAF1436	core		Zinc cluster transcription factor acuM
+SOG001089.OG0000940	lost	Cellulase	2	eAF1023,eAF1560	core	K22832	1,3-beta-glucanosyltransferase gel3
+SOG002253.OG0002101	lost	Zn_clus	2	eAF1023,eAF1090	core	K21546	C6 finger domain transcription factor hasA
+SOG002248.OG0002096	lost	Zn_clus	2	eAF1023,eAF1560	core		C6 finger domain transcription factor hasF
+SOG009524.OG0009337	lost	GST_C_6	2	47_10,ATCC_46645	shell		Failed axon connections homolog
+SOG007528.OG0007373	lost	Rhodanese	2	47_10,ATCC_42202	core	K18064	
+SOG004270.OG0004116	lost	E1-E2_ATPase	2	47_10,ATCC_42202	core	K01539,K01541	Sodium/potassium-transporting ATPase subunit alpha-1
+SOG001522.OG0001373	lost	ThiF	2	eAF1023,eAF1436	core	K01493,K08337	Ubiquitin-like modifier-activating enzyme atg7
+SOG000308.OG0000179	lost	ArgoN	2	eAF1023,eAF1436	core	K11593	Protein argonaute 5
+SOG006102.OG0005947	lost	VHS	2	47_4,eAF1560	core	K12404	ADP-ribosylation factor-binding protein GGA2
+SOG009131.OG0008965	gained	PK_Tyr_Ser-Thr	2	47_4,W72310	shell	K03097	CTD kinase subunit alpha
+SOG003387.OG0003233	lost	DCP2	2	ATCC_13073,eAF1090	core	K12613,K22073	mRNA decapping complex subunit 2
+SOG009479.OG0009292	lost	Integrase_H2C2	2	ATCC_13073,H237	shell		
+SOG008981.OG0008817	lost	Amino_oxidase	2	ATCC_13073,eAF1090	softcore		
+SOG000505.OG0000356	lost	Sugar_tr	2	ATCC_13073,ATCC_46645	core		Major facilitator superfamily multidrug transporter mfsB
+SOG008118.OG0007963	lost	TPR_Psidin_N	2	ATCC_13073,B5233	core	K20792	N-terminal acetyltransferase A complex subunit nat1
+SOG005442.OG0005287	lost	DMAP_binding	2	47_4,eAF1023	core		Uncharacterized protein C56F8.02
+SOG002822.OG0002669	lost	Arf	2	47_4,eAF1090	core	K04392,K07861	Ras-related C3 botulinum toxin substrate 1
+SOG005013.OG0004858	lost	EFG_C	2	ATCC_13073,eAF1436	core	K12852,K12853	116 kDa U5 small nuclear ribonucleoprotein component
+SOG005041.OG0004886	lost	Zn_clus	2	ATCC_13073,eAF1436	core		Quinic acid utilization activator
+SOG002897.OG0002744	lost	AAA_23	2	47_4,eAF1560	core	K12614	Structural maintenance of chromosomes protein 6
+SOG003596.OG0003442	lost	Zn_clus	2	eAF1090,eAF1560	core		Acetamidase regulatory protein
+SOG003982.OG0003828	lost	HTH_9	2	eAF1090,eAF1560	core	K03023	DNA-directed RNA polymerase III subunit rpc3
+SOG008989.OG0008825	lost	HSP70	2	47_4,ATCC_46645	softcore		Heat shock 70 kDa protein 12A
+SOG008432.OG0008277	lost	Fung_rhodopsin	2	ATCC_42202,W72310	core		
+SOG000374.OG0000231	lost	RRM_1	2	ATCC_13073,ATCC_42202	core		Pre-mRNA-splicing factor srp1
+SOG002514.OG0002362	lost	AMPK1_CBM	2	ATCC_13073,eAF1023	core		Cruciform DNA-recognizing protein 1 / CRP1 short N-terminal subpeptide / CRP1 short C-terminal subpeptide
+SOG006477.OG0006322	lost	RSN1_TM	2	ATCC_13073,H237	core	K21989	Vacuolar transmembrane transporter penV
+SOG009326.OG0009153	lost	DNA_pol3_delta2	2	47_4,H237	shell	K10756	Replication factor C subunit 3
+SOG003234.OG0003080	lost	Zn_clus	2	47_4,S02_30	core		Uncharacterized transcriptional regulatory protein C11D3.07c
+SOG007141.OG0006986	lost	Zn_clus	2	ATCC_46645,D141	core		Notoamide biosynthesis transcriptional activator notL'
+SOG005606.OG0005451	lost	DUF1771	2	ATCC_42202,D141	core		Smr domain-containing protein C11H11.03c
+SOG004708.OG0004554	lost	IBN_N	2	ATCC_13073,eAF1436	core	K15436	Uncharacterized protein C11G11.07
+SOG002897.OG0002744	lost	AAA_15	2	47_4,eAF1560	core	K12614	Structural maintenance of chromosomes protein 6
+SOG006576.OG0006421	lost	Zn_clus	2	eAF1090,eAF1436	core		C6 transcription factor ctf1
+SOG006405.OG0006250	lost	Lipase_GDSL_2	2	eAF1090,eAF1436	core		
+SOG000601.OG0000452	lost	Fung_rhodopsin	2	eAF1090,eAF1560	core	K02429	Glucose/galactose transporter
+SOG006476.OG0006321	lost	hGDE_N	2	eAF1090,eAF1436	core	K01196	Glycogen debranching enzyme / 4-alpha-glucanotransferase / Amylo-alpha-1,6-glucosidase
+SOG006405.OG0006250	lost	Lipase_GDSL	2	eAF1090,eAF1436	core		
+SOG000376.OG0000233	lost	zf-UBP_var	2	eAF1090,eAF1436	core	K11836	Ubiquitin carboxyl-terminal hydrolase 14
+SOG001238.OG0001089	lost	ADH_zinc_N_2	2	ATCC_46645,eAF1560	core	K13953	Alcohol dehydrogenase
+SOG001058.OG0000909	lost	Stc1	2	ATCC_46645,eAF1090	core		
+SOG007488.OG0007333	lost	LisH_PAC1	2	ATCC_46645,S02_30	core	K16794	Nuclear distribution protein nudF
+SOG001603.OG0001454	lost	Sugar_tr	2	ATCC_46645,H237	core		MFS-type transporter ppsE
+SOG001678.OG0001529	lost	2-Hacid_dh	2	ATCC_46645,H237	core	K00058	D-3-phosphoglycerate dehydrogenase 1, chloroplastic
+SOG002910.OG0002757	lost	PPIP5K2_N	2	ATCC_42202,eAF1436	core	K13024	Inositol hexakisphosphate and diphosphoinositol-pentakisphosphate kinase ASP+
+SOG008027.OG0007872	lost	p450	2	ATCC_46645,eAF1560	core	K11987,K17862,K17863,K17864	Psi-producing oxygenase A / Linoleate 8R-lipoxygenase / 9,12-octadecadienoate 8-hydroperoxide 8R-isomerase
+SOG006604.OG0006449	lost	Ank_5	2	ATCC_46645,H237	softcore		E3 ubiquitin-protein ligase KEG
+SOG006504.OG0006349	lost	Fungal_trans_2	2	B5233,H237	core		Zinc cluster transcription factor ZCF32
+SOG001974.OG0001822	gained	SH3_2	2	B5233,H237	core	K20121	Protein BZZ1
+SOG001844.OG0001692	lost	Ku_N	2	B5233,H237	core	K10885	ATP-dependent DNA helicase II subunit 2
+SOG008584.OG0008429	lost	Zn_clus	2	B5233,eAF1023	core		Cutinase transcription factor 1 alpha
+SOG006927.OG0006772	lost	Tup_N	2	B5233,H237	core	K06666	Transcriptional repressor rco-1
+SOG006635.OG0006480	lost	AreA_N	2	B5233,eAF1436	core	K09184	Nitrogen regulatory protein areA
+SOG007741.OG0007586	lost	LRR_14	2	B5233,TP9	core		
+SOG008444.OG0008289	lost	Zn_clus	2	B5233,eAF1023	core		Probable transcription factor lepB
+SOG004159.OG0004005	gained	GDP_Man_Dehyd	2	D141,W72310	core	K00067,K00789,K06210	Methionine adenosyltransferase 2 subunit beta
+SOG007034.OG0006879	lost	zf-C6H2	2	D141,eAF1560	core	K01265	Methionine aminopeptidase 1
+SOG001805.OG0001653	lost	eIF2A	2	B5233,eAF1560	core	K20408	GATOR2 complex protein WDR24
+SOG001805.OG0001653	lost	WD40	2	B5233,eAF1560	core	K20408	GATOR2 complex protein WDR24
+SOG001805.OG0001653	lost	Beta-prop_NOL10_N	2	B5233,eAF1560	core	K20408	GATOR2 complex protein WDR24
+SOG009054.OG0008889	lost	Mrx7	2	47_10,ATCC_42202	softcore		
+SOG004159.OG0004005	gained	Polysacc_synt_2	2	D141,W72310	core	K00067,K00789,K06210	Methionine adenosyltransferase 2 subunit beta
+SOG003557.OG0003403	lost	ATP-synt_ab_N	2	H237,eAF1560	core	K00700,K02133	ATP synthase subunit beta, mitochondrial
+SOG002817.OG0002664	lost	UBX7_N	2	47_10,47_4	core	K24348	
+SOG000214.OG0000104	lost	Zn_clus	2	47_10,eAF1436	core		Transcription regulator galc
+SOG000360.OG0000218	lost	Methyltransf_2	2	47_10,ATCC_42202	core		Methyltransferase cfoC
+SOG005758.OG0005603	lost	HpcH_HpaI	2	47_10,TP9	core	K02510	Hydroxypyruvate/pyruvate aldolase
+SOG005964.OG0005809	lost	OB_NTP_bind	2	47_4,eAF1090	core	K13117	Probable ATP-dependent RNA helicase DHX35
+SOG004100.OG0003946	lost	Zn_clus	2	47_4,eAF1560	core		Transcription factor FBD3
+SOG006635.OG0006480	lost	GATA_AreA	2	B5233,eAF1436	core	K09184	Nitrogen regulatory protein areA
+SOG007741.OG0007586	lost	LRR_8	2	B5233,TP9	core		
+SOG000505.OG0000356	gained	Sugar_tr	2	H237,eAF1436	core		Major facilitator superfamily multidrug transporter mfsB
+SOG004812.OG0004658	lost	BD-FAE	2	H237,S02_30	core		Probable carboxylesterase M8
+SOG003146.OG0002992	lost	Zn_clus	2	S02_30,eAF1436	core		Zn(2)-C6 fungal-type transcription factor afumD
+SOG009780.OG0009555	lost	Sugar_tr	2	H237,S02_30	shell		MFS-type transporter FPY5
+SOG002000.OG0001848	lost	Zn_clus	2	S02_30,eAF1023	core		Aspercryptin biosynthesis cluster-specific transcription regulator atnN
+SOG000724.OG0000575	lost	Hydrolase_4	2	S02_30,eAF1560	core	K08726	Epoxide hydrolase srdG
+SOG000797.OG0000648	lost	IBB	2	TP9,eAF1023	core	K15042	Importin subunit alpha
+SOG000657.OG0000508	lost	Zn_clus	2	H237,eAF1023	core		Aspercryptin biosynthesis cluster-specific transcription regulator atnN
+SOG001222.OG0001073	lost	ORC4_C	2	TP9,eAF1560	core	K02606	Origin recognition complex subunit 4
+SOG001222.OG0001073	gained	DUF815	2	TP9,eAF1560	core	K02606	Origin recognition complex subunit 4
+SOG006126.OG0005971	lost	Sugar_tr	2	TP9,eAF1560	core		MFS-type efflux pump MFS2
+SOG006126.OG0005971	lost	TRI12	2	TP9,eAF1560	core		MFS-type efflux pump MFS2
+SOG005964.OG0005809	lost	DEAD	2	TP9,eAF1090	core	K13117	Probable ATP-dependent RNA helicase DHX35
+SOG002753.OG0002600	lost	Peptidase_M28	2	TP9,eAF1560	core	K01293	Putative carboxypeptidase YOL153C
+SOG003419.OG0003265	lost	Zn_clus	2	TP9,eAF1023	core		
+SOG000016.OG0000001	lost	ABC_trans_N	2	TP9,eAF1023	core	K08711,K08712	ABC multidrug transporter A-2
+SOG000635.OG0000486	lost	Response_reg	2	W72310,eAF1090	core		Histidine protein kinase NIK1
+SOG009671.OG0009462	lost	HRDC	2	W72310,eAF1090	shell	K10901	ATP-dependent DNA helicase hus2/rqh1
+SOG005272.OG0005117	lost	AMP-binding_C	2	eAF1023,eAF1090	core	K22149	Acyl-CoA ligase sidI
+SOG000532.OG0000383	lost	CoA_binding	2	eAF1023,eAF1560	core	K01899	Succinate--CoA ligase [ADP-forming] subunit alpha, mitochondrial
+SOG006171.OG0006016	lost	PK_Tyr_Ser-Thr	2	eAF1023,eAF1436	core	K08286,K08853	Serine/threonine-protein kinase ppk30
+SOG006171.OG0006016	lost	Pkinase	2	eAF1023,eAF1436	core	K08286,K08853	Serine/threonine-protein kinase ppk30
+SOG009204.OG0009034	lost	PfkB	2	eAF1023,eAF1090	softcore	K00846	Ketohexokinase
+SOG001907.OG0001755	lost	NAD_binding_8	2	eAF1023,eAF1090	core	K00480	FAD-dependent monooxygenase OpS4
+SOG001548.OG0001399	gained	RNase_P_pop3	2	eAF1023,eAF1560	core	K12845	13 kDa ribonucleoprotein-associated protein
+SOG000540.OG0000391	lost	Glyco_hydro_3	2	eAF1436,eAF1560	core	K05349	Probable beta-glucosidase A
+SOG005963.OG0005808	lost	CUE	2	eAF1436,eAF1560	core	K06653	CUE domain-containing protein 5
+SOG005479.OG0005324	lost	Lipin_N	2	eAF1436,eAF1560	core	K15728	Nuclear elongation and deformation protein 1
+SOG005367.OG0005212	lost	Zn_clus	2	eAF1436,eAF1560	core		Transcription regulator galc
+SOG002627.OG0002475	lost	MFS_2	2	eAF1436,eAF1560	core	K15378	General alpha-glucoside permease
+SOG003910.OG0003756	lost	Skp1	2	eAF1436,eAF1560	core	K03094	E3 ubiquitin ligase complex SCF subunit sconC
+SOG006959.OG0006804	lost	Zn_clus	2	eAF1436,eAF1560	core		Transcriptional regulatory protein pro1

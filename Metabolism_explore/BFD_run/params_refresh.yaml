@@ -1,0 +1,46 @@
+# BFD functional annotation for the 16 A. fumigatus reference strains (Metabolism_explore).
+# Derived from Fungi_BFD_runs/BFD_function_full/params_full_nomerge.yaml (2026-12-20).
+# Differences: eggnog ON (KEGG KOs come from emapper), merge ON (parquet tables for this
+# small set), antiSMASH ON, run_setup false (input/ is prebuilt by
+# ../scripts/make_bfd_inputs.py). InterPro is NOT a BFD_FUNCTIONAL tool (Pfam only).
+pipeline: BFD
+n_test: 0
+run_setup: false
+skip_merge: false
+merge_all: true
+merge_if_stale: true
+# Refresh run (2026-12-21): no producers run; antiSMASH is a separate run (../BFD_run_antismash), so its merge is skipped here.
+# TargetP and dbCAN-CGC merges are forced because their tables were written before all 16 strains had results.
+skip_merges: "MERGE_ANTISMASH"
+force_merges: "MERGE_TARGETP,MERGE_CAZY_CGC"
+run_build_duckdb: false
+run_antismash: false
+run_pfam: false
+run_cazy: false
+run_cazy_cgc: false
+run_merops: false
+run_swissprot: false
+run_swissprot_annot: false
+run_signalp: false
+run_tmhmm: false
+run_targetp: false
+run_deeploc: false
+run_idp: false
+run_wolfpsort: false
+run_predgpi: false
+run_eggnog: false
+run_phobius: false
+run_deeptmhmm: false
+run_tcdb: false
+run_tf: false
+run_trnascan: false
+run_infernal: false
+run_busco_genome: false
+run_busco_pep: false
+run_asm_stats: false
+run_telomeres: false
+run_aa_freq: false
+run_codon_freq: false
+run_intergenic: false
+run_gene_stats: false
+targetp_store_dir: /bigdata/stajichlab/shared/projects/Afumigatus_RefStrains/Metabolism_explore/BFD_run/targetp_store   # keep this run's TargetP cache local, not in the shared BFD store

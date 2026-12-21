@@ -1,0 +1,41 @@
+# BFD functional annotation for the 16 A. fumigatus reference strains (Metabolism_explore).
+# Derived from Fungi_BFD_runs/BFD_function_full/params_full_nomerge.yaml (2026-12-20).
+# Differences: eggnog ON (KEGG KOs come from emapper), merge ON (parquet tables for this
+# small set), antiSMASH ON, run_setup false (input/ is prebuilt by
+# ../scripts/make_bfd_inputs.py). InterPro is NOT a BFD_FUNCTIONAL tool (Pfam only).
+pipeline: BFD
+n_test: 0
+run_setup: false
+skip_merge: false
+merge_all: true
+run_build_duckdb: false
+run_antismash: true
+run_pfam: true
+run_cazy: true
+run_cazy_cgc: true
+run_merops: true
+run_swissprot: true
+run_swissprot_annot: true
+run_signalp: true
+run_tmhmm: true
+run_targetp: true
+run_deeploc: true
+run_idp: true
+run_wolfpsort: true
+run_predgpi: true
+run_eggnog: true
+run_phobius: true
+run_deeptmhmm: false
+run_tcdb: true
+run_tf: true
+run_trnascan: false
+run_infernal: false
+run_busco_genome: true
+run_busco_pep: true
+run_asm_stats: true
+run_telomeres: true
+run_aa_freq: true
+run_codon_freq: true
+run_intergenic: true
+run_gene_stats: true
+targetp_store_dir: /bigdata/stajichlab/shared/projects/Afumigatus_RefStrains/Metabolism_explore/BFD_run/targetp_store   # keep this run's TargetP cache local, not in the shared BFD store
