@@ -1,0 +1,46 @@
+feature	mean_L1	mean_L2	mean_L3	p_3lineages	p_L3_vs_rest	fdr_3lineages	fdr_L3_vs_rest
+DeepLoc: Cell membrane	453.0	447.2	453.4	0.3876	0.4679	0.6229	0.726
+DeepLoc: Cell membrane|Endoplasmic reticulum	18.0	21.0	18.6	0.0879	0.5594	0.2637	0.8121
+DeepLoc: Cell membrane|Lysosome/Vacuole	167.8	168.0	158.6	0.0047	0.0013	0.0423	0.025
+DeepLoc: Cell membrane|Lysosome/Vacuole|Golgi apparatus	7.2	7.0	6.4	0.4105	0.1971	0.637	0.4208
+DeepLoc: Cytoplasm	2761.6	2751.2	2810.4	0.1142	0.0356	0.3023	0.1458
+DeepLoc: Cytoplasm|Cell membrane	40.2	40.4	36.4	0.041	0.013	0.1538	0.0937
+DeepLoc: Cytoplasm|Endoplasmic reticulum	20.2	20.4	19.4	0.2546	0.1389	0.4981	0.3472
+DeepLoc: Cytoplasm|Extracellular	34.4	35.8	38.0	0.2162	0.1132	0.466	0.2997
+DeepLoc: Cytoplasm|Golgi apparatus	21.6	21.4	20.8	0.5628	0.3027	0.7584	0.5045
+DeepLoc: Cytoplasm|Lysosome/Vacuole	40.8	38.2	37.6	0.0959	0.2131	0.2697	0.4208
+DeepLoc: Cytoplasm|Mitochondrion	45.0	45.8	43.0	0.1611	0.0809	0.3816	0.2428
+DeepLoc: Cytoplasm|Nucleus	1718.8	1717.4	1734.6	0.8277	0.5405	0.9085	0.8107
+DeepLoc: Cytoplasm|Nucleus|Extracellular	8.0	9.4	9.0	0.5533	0.8908	0.7584	0.9475
+DeepLoc: Cytoplasm|Nucleus|Lysosome/Vacuole	5.2	4.2	5.8	0.015	0.0406	0.075	0.1523
+DeepLoc: Cytoplasm|Nucleus|Mitochondrion	5.2	6.0	5.6	0.6138	1.0	0.7892	1.0
+DeepLoc: Cytoplasm|Nucleus|Peroxisome	7.2	7.2	6.4	0.0454	0.015	0.1572	0.0937
+DeepLoc: Cytoplasm|Peroxisome	40.8	39.6	40.6	0.6724	0.8009	0.8405	0.9475
+DeepLoc: Endoplasmic reticulum	564.2	568.8	564.4	0.746	0.7373	0.9038	0.9312
+DeepLoc: Endoplasmic reticulum|Golgi apparatus	85.8	89.8	83.2	0.004	0.0283	0.0423	0.1274
+DeepLoc: Endoplasmic reticulum|Lysosome/Vacuole	26.4	26.2	25.2	0.4559	0.2201	0.6839	0.4208
+DeepLoc: Endoplasmic reticulum|Lysosome/Vacuole|Golgi apparatus	16.8	15.4	18.8	0.0006	0.0017	0.0225	0.025
+DeepLoc: Endoplasmic reticulum|Peroxisome	8.2	8.2	8.4	1.0	0.7436	1.0	0.9312
+DeepLoc: Extracellular	731.6	726.2	733.0	0.5314	0.4659	0.7584	0.726
+DeepLoc: Extracellular|Cell membrane	17.4	19.8	18.8	0.0122	0.8535	0.075	0.9475
+DeepLoc: Extracellular|Endoplasmic reticulum	6.8	6.2	6.2	0.3489	0.6903	0.6039	0.9312
+DeepLoc: Extracellular|Lysosome/Vacuole	10.4	9.0	10.6	0.0546	0.2338	0.1755	0.4208
+DeepLoc: Golgi apparatus	126.2	127.0	133.4	0.0021	0.0007	0.0315	0.025
+DeepLoc: Lysosome/Vacuole	274.4	273.6	280.0	0.1447	0.0549	0.3618	0.1902
+DeepLoc: Lysosome/Vacuole|Golgi apparatus	32.4	33.0	33.0	0.8265	0.8482	0.9085	0.9475
+DeepLoc: Mitochondrion	788.0	786.4	803.8	0.0204	0.0053	0.0918	0.0599
+DeepLoc: Mitochondrion|Endoplasmic reticulum	17.8	17.4	19.4	0.2278	0.1062	0.466	0.2988
+DeepLoc: Mitochondrion|Peroxisome	14.2	14.4	14.0	0.9175	0.7253	0.9602	0.9312
+DeepLoc: Mitochondrion|Plastid	5.6	5.6	5.6	1.0	1.0	1.0	1.0
+DeepLoc: Nucleus	1569.8	1565.0	1583.6	0.573	0.3004	0.7584	0.5045
+DeepLoc: Nucleus|Endoplasmic reticulum	5.8	5.0	4.4	0.0059	0.024	0.0443	0.1199
+DeepLoc: Nucleus|Extracellular	13.0	8.6	12.8	0.0139	0.2318	0.075	0.4208
+DeepLoc: Nucleus|Lysosome/Vacuole	5.6	6.4	5.8	0.37	0.7449	0.6167	0.9312
+DeepLoc: Nucleus|Peroxisome	5.8	6.0	6.8	0.3185	0.1848	0.5733	0.4208
+DeepLoc: Peroxisome	107.4	104.8	103.6	0.001	0.0167	0.0225	0.0937
+DeepLoc: Plastid	4.6	5.2	5.2	0.7826	0.8392	0.9038	0.9475
+secretome consensus (DeepLoc+Phobius SP)	579.6	576.6	577.4	0.7833	0.8738	0.9038	0.9475
+SignalP6 SP	769.8	766.2	768.8	0.8954	0.9054	0.9594	0.9475
+TargetP SP	910.2	907.2	919.8	0.2205	0.0809	0.466	0.2428
+TargetP mTP	472.8	472.0	489.2	0.0288	0.0077	0.1178	0.0689
+DeepLoc extracellular	826.0	818.8	832.4	0.2945	0.1881	0.5522	0.4208
