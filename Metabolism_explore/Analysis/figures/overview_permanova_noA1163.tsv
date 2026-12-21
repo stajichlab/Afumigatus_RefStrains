@@ -1,0 +1,3 @@
+dataset	strains	features	F_3lineages	p_3lineages	F_L3_vs_rest	p_L3_vs_rest	PC1_pct	PC2_pct
+Pfam domain copies	15	1281	2.491	0.0044	3.823	0.0007	32.6	28.7
+KO copy number (eggNOG + KofamScan)	15	735	2.248	0.0003	2.587	0.0019	20.3	13.7
