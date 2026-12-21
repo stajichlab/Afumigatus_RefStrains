@@ -1,0 +1,89 @@
+pathway	name	n_SOGs	n_varying	with_gap	with_multi	frac_varying
+ko00621	Dioxin degradation	16	5	5	1	0.312
+ko00624	Polycyclic aromatic hydrocarbon degradation	16	5	5	1	0.312
+ko00982	Drug metabolism	26	8	8	0	0.308
+ko00980	Metabolism of xenobiotics by cytochrome P450	36	11	10	1	0.306
+ko00626	Naphthalene degradation	22	6	6	1	0.273
+ko00760	Nicotinate and nicotinamide metabolism	26	7	7	0	0.269
+ko00623	Toluene degradation	20	5	4	1	0.25
+ko00790	Folate biosynthesis	25	6	6	0	0.24
+ko00750	Vitamin B6 metabolism	13	3	3	0	0.231
+ko00650	Butanoate metabolism	35	8	8	0	0.229
+ko00030	Pentose phosphate pathway	32	7	6	2	0.219
+ko00250	Alanine, aspartate and glutamate metabolism	42	9	9	0	0.214
+ko00625	Chloroalkane and chloroalkene degradation	14	3	3	0	0.214
+ko00627	Aminobenzoate degradation	42	9	9	0	0.214
+ko00950	Isoquinoline alkaloid biosynthesis	19	4	4	1	0.211
+ko00520	Amino sugar and nucleotide sugar metabolism	90	19	18	1	0.211
+ko00620	Pyruvate metabolism	67	14	12	4	0.209
+ko00983	Drug metabolism	34	7	7	0	0.206
+ko00640	Propanoate metabolism	39	8	7	1	0.205
+ko00053	Ascorbate and aldarate metabolism	15	3	2	1	0.2
+ko00404	Staurosporine biosynthesis	15	3	3	0	0.2
+ko00410	beta-Alanine metabolism	26	5	5	1	0.192
+ko00480	Glutathione metabolism	42	8	8	1	0.19
+ko00630	Glyoxylate and dicarboxylate metabolism	59	11	10	2	0.186
+ko00770	Pantothenate and CoA biosynthesis	27	5	5	1	0.185
+ko00910	Nitrogen metabolism	34	6	6	0	0.176
+ko00310	Lysine degradation	29	5	4	2	0.172
+ko00040	Pentose and glucuronate interconversions	47	8	6	2	0.17
+ko00350	Tyrosine metabolism	47	8	8	1	0.17
+ko00541	Biosynthesis of various nucleotide sugars	12	2	2	0	0.167
+ko00300	Lysine biosynthesis	12	2	2	0	0.167
+ko00710	Carbon fixation by Calvin cycle	24	4	3	1	0.167
+ko00010	Glycolysis / Gluconeogenesis	56	9	7	2	0.161
+ko00330	Arginine and proline metabolism	58	9	9	1	0.155
+ko00780	Biotin metabolism	13	2	2	0	0.154
+ko00340	Histidine metabolism	13	2	2	0	0.154
+ko00460	Cyanoamino acid metabolism	33	5	5	0	0.152
+ko00362	Benzoate degradation	20	3	3	0	0.15
+ko00260	Glycine, serine and threonine metabolism	67	10	9	3	0.149
+ko00600	Sphingolipid metabolism	41	6	5	1	0.146
+ko00930	Caprolactam degradation	14	2	1	1	0.143
+ko00361	Chlorocyclohexane and chlorobenzene degradation	14	2	2	0	0.143
+ko00061	Fatty acid biosynthesis	21	3	3	0	0.143
+ko00051	Fructose and mannose metabolism	44	6	6	0	0.136
+ko00052	Galactose metabolism	45	6	6	0	0.133
+ko00960	Tropane, piperidine and pyridine alkaloid biosynthesis	15	2	2	1	0.133
+ko00380	Tryptophan metabolism	54	7	6	1	0.13
+ko00280	Valine, leucine and isoleucine degradation	46	6	4	2	0.13
+ko00130	Ubiquinone and other terpenoid-quinone biosynthesis	23	3	2	1	0.13
+ko00220	Arginine biosynthesis	31	4	4	0	0.129
+ko00565	Ether lipid metabolism	16	2	2	0	0.125
+ko00360	Phenylalanine metabolism	43	5	5	1	0.116
+ko00920	Sulfur metabolism	26	3	2	1	0.115
+ko00785	Lipoic acid metabolism	18	2	1	1	0.111
+ko00190	Oxidative phosphorylation	86	9	9	0	0.105
+ko00946	Degradation of flavonoids	19	2	2	0	0.105
+ko00561	Glycerolipid metabolism	38	4	3	1	0.105
+ko00071	Fatty acid degradation	29	3	3	0	0.103
+ko00500	Starch and sucrose metabolism	88	9	8	1	0.102
+ko00430	Taurine and hypotaurine metabolism	10	1	1	0	0.1
+ko00563	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	30	3	3	0	0.1
+ko00970	Aminoacyl-tRNA biosynthesis	40	4	4	0	0.1
+ko00514	Other types of O-glycan biosynthesis	10	1	1	0	0.1
+ko00240	Pyrimidine metabolism	32	3	3	0	0.094
+ko00513	Various types of N-glycan biosynthesis	32	3	2	1	0.094
+ko00670	One carbon pool by folate	33	3	2	1	0.091
+ko00999	Biosynthesis of various plant secondary metabolites	22	2	2	0	0.091
+ko00230	Purine metabolism	66	6	6	0	0.091
+ko00062	Fatty acid elongation	11	1	1	0	0.091
+ko00020	Citrate cycle (TCA cycle)	33	3	2	1	0.091
+ko00975	Biosynthesis of various siderophores	11	1	1	0	0.091
+ko00592	alpha-Linolenic acid metabolism	11	1	1	0	0.091
+ko00510	N-Glycan biosynthesis	34	3	3	0	0.088
+ko00643	Styrene degradation	25	2	2	0	0.08
+ko00511	Other glycan degradation	15	1	1	0	0.067
+ko00400	Phenylalanine, tyrosine and tryptophan biosynthesis	31	2	2	0	0.065
+ko00521	Streptomycin biosynthesis	16	1	1	0	0.062
+ko00564	Glycerophospholipid metabolism	53	3	3	0	0.057
+ko00740	Riboflavin metabolism	18	1	1	0	0.056
+ko00270	Cysteine and methionine metabolism	57	3	3	0	0.053
+ko00860	Porphyrin metabolism	19	1	1	0	0.053
+ko00290	Valine, leucine and isoleucine biosynthesis	19	1	1	0	0.053
+ko00730	Thiamine metabolism	21	1	1	0	0.048
+ko00680	Methane metabolism	24	1	1	0	0.042
+ko00900	Terpenoid backbone biosynthesis	26	1	1	0	0.038
+ko00100	Steroid biosynthesis	32	1	1	0	0.031
+ko00562	Inositol phosphate metabolism	37	1	1	0	0.027
+ko00720	Other carbon fixation pathways	15	0	0	0	0.0

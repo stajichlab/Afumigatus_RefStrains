@@ -1,0 +1,6 @@
+scored: 8331; failed QC (one strain >=5x median divergence and >2% divergent, or protein length ratio >1.1): 3518; kept: 4813
+kept SOGs tested: 4813; dropped: 34 ({'short_alignment': 19, 'bad_codon': 15})
+genome-wide pN/pS (polymorphism per site, N over S): 0.301
+genes with S_poly = 0: 310; with no variation: 92
+FDR < 0.05 for excess N polymorphism: 16; mean dS 0.00483; mean dN 0.00140
+omega > 1 with dS >= 0.002: 65

@@ -1,0 +1,43 @@
+##gff-version 3
+##PAF	V6Z79_000012-T1	352	0	346	-	scaffold_2	4685192	1177846	1178881	549	1044	0	AS:i:910	ms:i:910	np:i:234	da:i:18	do:i:15	cg:Z:99M2D112M1I72M2I60M	cs:Z:*ctgM*gccI:3*atgT:4*gtgA:1*gacG*gacQ*cacG:4*ataF:1*aagQ:1*cacY:1*gaaG:3*gtcS:11*ctcD*gtcI*tcgT:1*cgcK:1*ggcM:2*gccK*aacH:7*gcgP:1*atcR*gctE*cagA:2*cagE*gtgI*actV*gacS*gccR:2*gcgS:1*gggK*tccC*tacF:1*tacF*atgC:3*ggtA*ttgT:2*gtcA:1*aacD:1*gaaD:2*aagA*cgaD*gaaM*ggcK-ggcttc:2*gtgI:3*gacA:2*acgV*aacE:2*gcgG:1*gcgL:6*gagD:2*cacQ*gccQ*ctgC:1*ggcA:1*tacF:8*gccN:21*gatK*acgS*gcgC:1*aagH:1*acgQ:1*gcgR:4*gtcI:1*aagN:5*ctcV:6*gtgI*gacE:6*acgV:1*attV*cggK*ttcL:2*tggY:1*agcQ*ttcY*cagL:2+G*cggT:1*gcgD*gatE*cccL:4*agcE:2*gcgI*cggA*aagQ*acgM*gcgR*gagR*atgL*aagD*ctgV:2*gtgL:1*gttL*gtgA*gagN:2*atcW*tcgL*ggcD*aacE*gcgE*gacK*accP*gagH*tcgP*acgD*gatP*cagN*ctgH*gatE*ttcV:1*cttV*gagR*gcgV*tatW:1*catQ*gctS*agtI:1*gtgI*attL*attL:4*aagD:1*gacA:2*ctgE*gagK*gcaV*gtcT*gacE+QM*tcgA*cgcA*tacA*aagT*gatY*tacT*gacN:1*gtgA:1*ggtA*attF:2*ccgY*tggF*acgI:1*aacT:5*aagR*atcV*aagM:3*cctQ:1*cggQ*ccgK:1*gagD:1*gagA*ttcS:2*ttgS*cccT*aagL*gatS*cctR*aagE:2*attL:2*gagP*cccF:1*gagA:1*ttcY*aagM:1
+scaffold_2	miniprot	mRNA	1177847	1178881	910	-	.	ID=MP000001;Identity=0.5259;Positive=0.6724;Target=V6Z79_000012-T1 1 346
+scaffold_2	miniprot	CDS	1177847	1178881	0	-	0	Parent=MP000001;Target=V6Z79_000012-T1 1 346
+##PAF	V6Z79_000013-T1	280	60	280	-	scaffold_2	4685192	4683643	4684419	654	660	0	AS:i:1098	ms:i:1174	np:i:219	da:i:-1	do:i:0	cg:Z:99M67V77M52N43M	cs:Z::61*catQ:37*gtV~gt64ag-c:44*cagR:32~gt52ag:43
+scaffold_2	miniprot	mRNA	4683641	4684419	1174	-	.	ID=MP000002;Identity=0.9909;Positive=0.9955;Target=V6Z79_000013-T1 61 280
+scaffold_2	miniprot	CDS	4684121	4684419	0	-	0	Parent=MP000002;Target=V6Z79_000013-T1 61 159
+scaffold_2	miniprot	CDS	4683825	4684056	0	-	1	Parent=MP000002;Target=V6Z79_000013-T1 160 237
+scaffold_2	miniprot	CDS	4683644	4683772	0	-	0	Parent=MP000002;Target=V6Z79_000013-T1 238 280
+scaffold_2	miniprot	stop_codon	4683641	4683643	0	-	0	Parent=MP000002
+##PAF	V6Z79_000014-T1	117	0	117	-	scaffold_2	4685192	4683120	4683523	342	351	0	AS:i:569	ms:i:605	np:i:116	da:i:0	do:i:0	cg:Z:31M55V85M	cs:Z::24*atgL:6*cgR~gt52ag-c:7*cagE:53*gagA:23
+scaffold_2	miniprot	mRNA	4683118	4683523	605	-	.	ID=MP000003;Identity=0.9744;Positive=0.9915;Target=V6Z79_000014-T1 1 117
+scaffold_2	miniprot	CDS	4683429	4683523	0	-	0	Parent=MP000003;Target=V6Z79_000014-T1 1 31
+scaffold_2	miniprot	CDS	4683121	4683376	0	-	1	Parent=MP000003;Target=V6Z79_000014-T1 32 117
+scaffold_2	miniprot	stop_codon	4683118	4683120	0	-	0	Parent=MP000003
+##PAF	V6Z79_000015-T1	313	0	313	+	scaffold_2	4685192	4680182	4681121	930	939	0	AS:i:1651	ms:i:1651	np:i:311	da:i:0	do:i:0	cg:Z:313M	cs:Z::9*acaA:98*atcV:156*tcaP:47
+scaffold_2	miniprot	mRNA	4680183	4681124	1651	+	.	ID=MP000004;Identity=0.9904;Positive=0.9936;Target=V6Z79_000015-T1 1 313
+scaffold_2	miniprot	CDS	4680183	4681121	0	+	0	Parent=MP000004;Target=V6Z79_000015-T1 1 313
+scaffold_2	miniprot	stop_codon	4681122	4681124	0	+	0	Parent=MP000004
+##PAF	V6Z79_000016-T1	899	0	899	+	scaffold_2	4685192	4673234	4676050	2688	2757	0	AS:i:4655	ms:i:4690	np:i:897	da:i:0	do:i:0	cg:Z:648M20D38M62V212M	cs:Z::648-aagtaagccacttctgctctcttgtggaaggattgcaagctgatagaaacctttgcgaaa*agcN:37*atI~gt59ag-c:121*gtaA:63*accI:26
+scaffold_2	miniprot	mRNA	4673235	4676053	4690	+	.	ID=MP000005;Identity=0.9750;Positive=0.9761;Target=V6Z79_000016-T1 1 899
+scaffold_2	miniprot	CDS	4673235	4675354	0	+	0	Parent=MP000005;Target=V6Z79_000016-T1 1 686
+scaffold_2	miniprot	CDS	4675414	4676050	0	+	1	Parent=MP000005;Target=V6Z79_000016-T1 687 899
+scaffold_2	miniprot	stop_codon	4676051	4676053	0	+	0	Parent=MP000005
+##PAF	V6Z79_000017-T1	165	0	165	+	scaffold_2	4685192	4672053	4672596	495	543	0	AS:i:869	ms:i:869	np:i:165	da:i:0	do:i:0	cg:Z:45M16D120M	cs:Z::45-gtccggggccgagacggttgattttacttgtacgctccggtgacacag:120
+scaffold_2	miniprot	mRNA	4672054	4672599	869	+	.	ID=MP000006;Identity=0.9116;Positive=0.9116;Target=V6Z79_000017-T1 1 165
+scaffold_2	miniprot	CDS	4672054	4672596	0	+	0	Parent=MP000006;Target=V6Z79_000017-T1 1 165
+scaffold_2	miniprot	stop_codon	4672597	4672599	0	+	0	Parent=MP000006
+##PAF	V6Z79_000018-T1	175	0	175	+	scaffold_2	4685192	4670091	4670616	522	525	0	AS:i:913	ms:i:913	np:i:174	da:i:0	do:i:0	cg:Z:175M	cs:Z::29*gagG:145
+scaffold_2	miniprot	mRNA	4670092	4670619	913	+	.	ID=MP000007;Identity=0.9943;Positive=0.9943;Target=V6Z79_000018-T1 1 175
+scaffold_2	miniprot	CDS	4670092	4670616	0	+	0	Parent=MP000007;Target=V6Z79_000018-T1 1 175
+scaffold_2	miniprot	stop_codon	4670617	4670619	0	+	0	Parent=MP000007
+##PAF	V6Z79_000019-T1	552	0	552	-	scaffold_2	4685192	4667257	4669034	1638	1710	0	AS:i:2803	ms:i:2839	np:i:550	da:i:0	do:i:0	cg:Z:239M18D122M70V190M	cs:Z::36*ctaR:146*aaaR:55-aggtatggagaattactccacgtttgtaggctggagcctctctgattatcccgt:8*cagR:113*cgR~gt67ag-t:145*cctA:3*gtgM:6*cggQ:33
+scaffold_2	miniprot	mRNA	4667255	4669034	2839	-	.	ID=MP000008;Identity=0.9579;Positive=0.9649;Target=V6Z79_000019-T1 1 552
+scaffold_2	miniprot	CDS	4667896	4669034	0	-	0	Parent=MP000008;Target=V6Z79_000019-T1 1 361
+scaffold_2	miniprot	CDS	4667258	4667828	0	-	1	Parent=MP000008;Target=V6Z79_000019-T1 362 552
+scaffold_2	miniprot	stop_codon	4667255	4667257	0	-	0	Parent=MP000008
+##PAF	V6Z79_000020-T1	317	0	317	-	scaffold_2	4685192	4665641	4666711	945	953	0	AS:i:1576	ms:i:1659	np:i:317	da:i:0	do:i:0	cg:Z:98M59V77M2F51M64U89M	cs:Z::45*ctcI:52*caQ~gt56ag-g:77-at:51*gG~gt61ag-gc:55*ctgM:33
+scaffold_2	miniprot	mRNA	4665639	4666711	1659	-	.	ID=MP000009;Frameshift=true;Identity=0.9916;Positive=0.9979;Target=V6Z79_000020-T1 1 317
+scaffold_2	miniprot	CDS	4666416	4666711	0	-	0	Parent=MP000009;Target=V6Z79_000020-T1 1 98
+scaffold_2	miniprot	CDS	4665972	4666359	0	-	1	Parent=MP000009;Frameshift=true;Target=V6Z79_000020-T1 99 227
+scaffold_2	miniprot	CDS	4665642	4665910	0	-	2	Parent=MP000009;Target=V6Z79_000020-T1 228 317
+scaffold_2	miniprot	stop_codon	4665639	4665641	0	-	0	Parent=MP000009

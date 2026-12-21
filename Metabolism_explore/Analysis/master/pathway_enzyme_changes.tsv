@@ -1,0 +1,386 @@
+pathway	name	SOG	KO	swissprot	pangenome_class	copy_numbers	n_lacking	n_multi
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG000100.OG0000029	K01207	Beta-hexosaminidase	shell	1,0,1,0,0,0,0,0,1,1,0,1,0,1,0,1	9	0
+ko00531	Glycosaminoglycan degradation	SOG000100.OG0000029	K01207	Beta-hexosaminidase	shell	1,0,1,0,0,0,0,0,1,1,0,1,0,1,0,1	9	0
+ko00620	Pyruvate metabolism	SOG000102.OG0000030	K00467	FMN-dependent alpha-hydroxy acid dehydrogenase PB1A11.03	shell	1,0,1,0,0,0,0,0,1,2,0,1,0,1,0,1	9	1
+ko00790	Folate biosynthesis	SOG000106.OG0000032	K01930	Folylpolyglutamate synthase	shell	1,0,1,0,0,1,0,0,1,1,0,1,1,0,0,1	8	0
+ko00010	Glycolysis / Gluconeogenesis	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00020	Citrate cycle (TCA cycle)	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00260	Glycine, serine and threonine metabolism	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00280	Valine, leucine and isoleucine degradation	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00310	Lysine degradation	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00380	Tryptophan metabolism	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00620	Pyruvate metabolism	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00630	Glyoxylate and dicarboxylate metabolism	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00640	Propanoate metabolism	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00670	One carbon pool by folate	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00785	Lipoic acid metabolism	SOG000114.OG0000039	K00382	Sugar transporter 3	core	2,1,1,1,1,1,2,2,1,1,1,1,2,2,1,2	0	6
+ko00920	Sulfur metabolism	SOG000115.OG0000040	K00387	Sulfite oxidase	core	2,2,1,1,2,2,2,1,1,1,1,1,2,2,2,1	0	8
+ko00620	Pyruvate metabolism	SOG000145.OG0000061	K00102	D-lactate dehydrogenase [cytochrome], mitochondrial	shell	1,1,1,0,0,0,0,0,0,0,0,0,1,1,1,0	10	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG000147.OG0000063	K01183	Chitinase Dda_7450	core	1,1,1,1,1,1,1,1,1,2,1,3,1,1,1,3	0	3
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG000167.OG0000072	K01443	N-acetylglucosamine-6-phosphate deacetylase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	11	0
+ko00260	Glycine, serine and threonine metabolism	SOG000171.OG0000074	K00130	Betaine aldehyde dehydrogenase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	11	0
+ko00670	One carbon pool by folate	SOG000171.OG0000074	K00130	Betaine aldehyde dehydrogenase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	11	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG000173.OG0000075	K02564	Glucosamine-6-phosphate deaminase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	11	0
+ko00280	Valine, leucine and isoleucine degradation	SOG000178.OG0000079	K09699	Lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex, mitochondrial	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	11	0
+ko00640	Propanoate metabolism	SOG000178.OG0000079	K09699	Lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex, mitochondrial	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	11	0
+ko00785	Lipoic acid metabolism	SOG000178.OG0000079	K09699	Lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex, mitochondrial	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	11	0
+ko00770	Pantothenate and CoA biosynthesis	SOG000210.OG0000101	K00077	Oxidoreductase AFT12-1	softcore	1,1,0,1,1,1,1,1,1,2,2,2,1,1,1,2	1	4
+ko00250	Alanine, aspartate and glutamate metabolism	SOG000221.OG0000109	K13524	4-aminobutyrate aminotransferase	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00280	Valine, leucine and isoleucine degradation	SOG000221.OG0000109	K13524	4-aminobutyrate aminotransferase	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00410	beta-Alanine metabolism	SOG000221.OG0000109	K13524	4-aminobutyrate aminotransferase	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00640	Propanoate metabolism	SOG000221.OG0000109	K13524	4-aminobutyrate aminotransferase	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00650	Butanoate metabolism	SOG000221.OG0000109	K13524	4-aminobutyrate aminotransferase	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00010	Glycolysis / Gluconeogenesis	SOG000231.OG0000116	K00002	Uncharacterized oxidoreductase C26F1.07	core	1,2,1,1,2,1,1,1,2,1,1,1,1,1,1,1	0	3
+ko00040	Pentose and glucuronate interconversions	SOG000231.OG0000116	K00002	Uncharacterized oxidoreductase C26F1.07	core	1,2,1,1,2,1,1,1,2,1,1,1,1,1,1,1	0	3
+ko00053	Ascorbate and aldarate metabolism	SOG000231.OG0000116	K00002	Uncharacterized oxidoreductase C26F1.07	core	1,2,1,1,2,1,1,1,2,1,1,1,1,1,1,1	0	3
+ko00561	Glycerolipid metabolism	SOG000231.OG0000116	K00002	Uncharacterized oxidoreductase C26F1.07	core	1,2,1,1,2,1,1,1,2,1,1,1,1,1,1,1	0	3
+ko00620	Pyruvate metabolism	SOG000231.OG0000116	K00002	Uncharacterized oxidoreductase C26F1.07	core	1,2,1,1,2,1,1,1,2,1,1,1,1,1,1,1	0	3
+ko00930	Caprolactam degradation	SOG000231.OG0000116	K00002	Uncharacterized oxidoreductase C26F1.07	core	1,2,1,1,2,1,1,1,2,1,1,1,1,1,1,1	0	3
+ko00500	Starch and sucrose metabolism	SOG000232.OG0000117	K01179	Acetate/butyrate--CoA ligase AAE7, peroxisomal	core	1,2,1,1,1,1,1,1,1,1,1,2,1,1,2,1	0	3
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG000240.OG0000123	K01183	Chitinase Dda_7450	shell	0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0	14	0
+ko00600	Sphingolipid metabolism	SOG000256.OG0000138	K04708	3-ketodihydrosphingosine reductase ksrA	core	1,1,1,1,2,1,1,1,1,2,1,1,1,1,1,1	0	2
+ko00730	Thiamine metabolism	SOG000312.OG0000181	K01078	Phytase A	shell	0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0	14	0
+ko00740	Riboflavin metabolism	SOG000312.OG0000181	K01078	Phytase A	shell	0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0	14	0
+ko00330	Arginine and proline metabolism	SOG000332.OG0000195	K09123	Cis-3-hydroxy-L-proline dehydratase	shell	0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0	14	0
+ko00230	Purine metabolism	SOG000334.OG0000196	K03783	Purine nucleoside phosphorylase	shell	1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0	14	0
+ko00760	Nicotinate and nicotinamide metabolism	SOG000334.OG0000196	K03783	Purine nucleoside phosphorylase	shell	1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0	14	0
+ko00480	Glutathione metabolism	SOG000362.OG0000220	K00799	Glutathione S-transferase 1	softcore	1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1	1	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG000362.OG0000220	K00799	Glutathione S-transferase 1	softcore	1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1	1	0
+ko00982	Drug metabolism	SOG000362.OG0000220	K00799	Glutathione S-transferase 1	softcore	1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1	1	0
+ko00983	Drug metabolism	SOG000362.OG0000220	K00799	Glutathione S-transferase 1	softcore	1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1	1	0
+ko00480	Glutathione metabolism	SOG000363.OG0000220	K00799	Glutathione S-transferase 1	shell	0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0	14	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG000363.OG0000220	K00799	Glutathione S-transferase 1	shell	0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0	14	0
+ko00982	Drug metabolism	SOG000363.OG0000220	K00799	Glutathione S-transferase 1	shell	0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0	14	0
+ko00983	Drug metabolism	SOG000363.OG0000220	K00799	Glutathione S-transferase 1	shell	0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0	14	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG000367.OG0000224	K01253	Bifunctional epoxide hydrolase 2 / Cytosolic epoxide hydrolase 2 / Lipid-phosphate phosphatase	core	1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1	0	1
+ko00280	Valine, leucine and isoleucine degradation	SOG000400.OG0000253	K00020	Probable 3-hydroxyisobutyrate dehydrogenase, mitochondrial	core	1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2	0	1
+ko00906	Carotenoid biosynthesis	SOG000516.OG0000367	K17842	Carotenoid dioxygenase	core	1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1	0	1
+ko00630	Glyoxylate and dicarboxylate metabolism	SOG000528.OG0000379	K00015	4-methyl-2-oxopentanoate reductase A	softcore	1,1,1,2,1,1,1,1,1,1,1,1,2,0,1,1	1	2
+ko00040	Pentose and glucuronate interconversions	SOG000529.OG0000380	K00065	2-dehydro-3-deoxy-D-gluconate 5-dehydrogenase	core	1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1	0	1
+ko00030	Pentose phosphate pathway	SOG000578.OG0000429	K01807	Ribose-5-phosphate isomerase	core	1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1	0	1
+ko00710	Carbon fixation by Calvin cycle	SOG000578.OG0000429	K01807	Ribose-5-phosphate isomerase	core	1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1	0	1
+ko00330	Arginine and proline metabolism	SOG001521.OG0001372	K00147	Probable gamma-glutamyl phosphate reductase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00332	Carbapenem biosynthesis	SOG001521.OG0001372	K00147	Probable gamma-glutamyl phosphate reductase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00254	Aflatoxin biosynthesis	SOG006566.OG0006411	K17649	Demethylsterigmatocystin 6-O-methyltransferase	core	1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1	0	1
+ko00404	Staurosporine biosynthesis	SOG007215.OG0007060	K18281	Nonribosomal peptide synthetase 9	softcore	1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1	1	0
+ko00901	Indole alkaloid biosynthesis	SOG008669.OG0008512	K18884	4-dimethylallyltryptophan N-methyltransferase easF	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00380	Tryptophan metabolism	SOG008672.OG0008515	K03781	Catalase easC	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00630	Glyoxylate and dicarboxylate metabolism	SOG008672.OG0008515	K03781	Catalase easC	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00901	Indole alkaloid biosynthesis	SOG008673.OG0008516	K19184	Fumigaclavine B O-acetyltransferase easN	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00901	Indole alkaloid biosynthesis	SOG008675.OG0008518	K17746	Chanoclavine-I dehydrogenase	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00901	Indole alkaloid biosynthesis	SOG008677.OG0008520	K19183	Festuclavine dehydrogenase easG	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00541	Biosynthesis of various nucleotide sugars	SOG008688.OG0008531	K00326	NADH-cytochrome b5 reductase 1	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG008702.OG0008543	K00075	UDP-N-acetylenolpyruvoylglucosamine reductase	softcore	1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1	1	0
+ko00550	Peptidoglycan biosynthesis	SOG008702.OG0008543	K00075	UDP-N-acetylenolpyruvoylglucosamine reductase	softcore	1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1	1	0
+ko00240	Pyrimidine metabolism	SOG008708.OG0008549	K01493	Deoxycytidylate deaminase	softcore	1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00100	Steroid biosynthesis	SOG008719.OG0008560	K07750	C-4 methylsterol oxidase ERG25	softcore	1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1	1	0
+ko00010	Glycolysis / Gluconeogenesis	SOG008780.OG0008618	K00016	L-lactate dehydrogenase A	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00270	Cysteine and methionine metabolism	SOG008780.OG0008618	K00016	L-lactate dehydrogenase A	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00620	Pyruvate metabolism	SOG008780.OG0008618	K00016	L-lactate dehydrogenase A	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00640	Propanoate metabolism	SOG008780.OG0008618	K00016	L-lactate dehydrogenase A	softcore	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1	1	0
+ko00052	Galactose metabolism	SOG008785.OG0008623	K07407	Probable alpha-galactosidase A	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00561	Glycerolipid metabolism	SOG008785.OG0008623	K07407	Probable alpha-galactosidase A	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00600	Sphingolipid metabolism	SOG008785.OG0008623	K07407	Probable alpha-galactosidase A	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00603	Glycosphingolipid biosynthesis	SOG008785.OG0008623	K07407	Probable alpha-galactosidase A	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00760	Nicotinate and nicotinamide metabolism	SOG008808.OG0008646	K01950	Glutamine-dependent NAD(+) synthetase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00592	alpha-Linolenic acid metabolism	SOG008812.OG0008650	K05894	Putative NADPH dehydrogenase C23G7.10c	softcore	1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00650	Butanoate metabolism	SOG008828.OG0008666	K18369	Alcohol dehydrogenase	softcore	1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00909	Sesquiterpenoid and triterpenoid biosynthesis	SOG008831.OG0008669	K06045	Triterpene cyclase polA	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00260	Glycine, serine and threonine metabolism	SOG008847.OG0008685	K01620	Low specificity L-threonine aldolase	softcore	1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0	1	0
+ko00623	Toluene degradation	SOG008850.OG0008688	K03380	Phenol 2-monooxygenase fsqG	softcore	1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1	1	0
+ko00627	Aminobenzoate degradation	SOG008850.OG0008688	K03380	Phenol 2-monooxygenase fsqG	softcore	1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1	1	0
+ko00630	Glyoxylate and dicarboxylate metabolism	SOG008870.OG0008706	K11517	Oxidase FUB9	softcore	1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1	1	0
+ko00970	Aminoacyl-tRNA biosynthesis	SOG008890.OG0008726	K22503	Aspartate--tRNA ligase, cytoplasmic	shell	1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1	2	0
+ko00563	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	SOG008901.OG0008737	K07542	GPI mannosyltransferase 2	softcore	1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0	1	0
+ko00361	Chlorocyclohexane and chlorobenzene degradation	SOG008910.OG0008746	K01061	Putative carboxymethylenebutenolidase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00364	Fluorobenzoate degradation	SOG008910.OG0008746	K01061	Putative carboxymethylenebutenolidase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00623	Toluene degradation	SOG008910.OG0008746	K01061	Putative carboxymethylenebutenolidase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG008919.OG0008755	K01183	Endochitinase B	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00190	Oxidative phosphorylation	SOG008921.OG0008757	K01535	Plasma membrane ATPase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00040	Pentose and glucuronate interconversions	SOG008925.OG0008761	K01728	Probable pectate lyase F	softcore	1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00254	Aflatoxin biosynthesis	SOG008926.OG0008762	K17649	O-methyltransferase ucdC	softcore	1,1,0,1,1,1,1,1,1,1,2,1,1,1,1,1	1	1
+ko00260	Glycine, serine and threonine metabolism	SOG008928.OG0008764	K00306	Peroxisomal sarcosine oxidase 1	softcore	1,1,1,1,1,1,1,1,1,1,2,0,1,1,1,1	1	1
+ko00310	Lysine degradation	SOG008928.OG0008764	K00306	Peroxisomal sarcosine oxidase 1	softcore	1,1,1,1,1,1,1,1,1,1,2,0,1,1,1,1	1	1
+ko00623	Toluene degradation	SOG008937.OG0008773	K03380		softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00627	Aminobenzoate degradation	SOG008937.OG0008773	K03380		softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00510	N-Glycan biosynthesis	SOG008977.OG0008813	K12667	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit SWP1	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00513	Various types of N-glycan biosynthesis	SOG008977.OG0008813	K12667	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit SWP1	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00760	Nicotinate and nicotinamide metabolism	SOG008983.OG0008819	K11121	NAD-dependent protein deacetylase hst1	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00480	Glutathione metabolism	SOG008990.OG0008826	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG008990.OG0008826	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00982	Drug metabolism	SOG008990.OG0008826	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00983	Drug metabolism	SOG008990.OG0008826	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00480	Glutathione metabolism	SOG008992.OG0008828	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG008992.OG0008828	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00982	Drug metabolism	SOG008992.OG0008828	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00983	Drug metabolism	SOG008992.OG0008828	K00799	Glutathione S-transferase-like protein tpcF	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00909	Sesquiterpenoid and triterpenoid biosynthesis	SOG008994.OG0008830	K15811	Protostadienol synthase A	softcore	1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1	1	0
+ko00621	Dioxin degradation	SOG008998.OG0008834	K00480	FAD-dependent monooxygenase OpS4	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00624	Polycyclic aromatic hydrocarbon degradation	SOG008998.OG0008834	K00480	FAD-dependent monooxygenase OpS4	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00626	Naphthalene degradation	SOG008998.OG0008834	K00480	FAD-dependent monooxygenase OpS4	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG009002.OG0008838	K01253	Putative epoxide hydrolase	softcore	1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1	1	0
+ko00480	Glutathione metabolism	SOG009009.OG0008845	K00799	Glutathione S-transferase U2	softcore	0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG009009.OG0008845	K00799	Glutathione S-transferase U2	softcore	0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00982	Drug metabolism	SOG009009.OG0008845	K00799	Glutathione S-transferase U2	softcore	0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00983	Drug metabolism	SOG009009.OG0008845	K00799	Glutathione S-transferase U2	softcore	0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00030	Pentose phosphate pathway	SOG009032.OG0008867	K01808	Putative ribose 5-phosphate isomerase B	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00051	Fructose and mannose metabolism	SOG009032.OG0008867	K01808	Putative ribose 5-phosphate isomerase B	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00710	Carbon fixation by Calvin cycle	SOG009032.OG0008867	K01808	Putative ribose 5-phosphate isomerase B	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00190	Oxidative phosphorylation	SOG009067.OG0008902	K03965	NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 9	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00510	N-Glycan biosynthesis	SOG009069.OG0008904	K01230	Mannosyl-oligosaccharide 1,2-alpha-mannosidase IA	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00513	Various types of N-glycan biosynthesis	SOG009069.OG0008904	K01230	Mannosyl-oligosaccharide 1,2-alpha-mannosidase IA	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00650	Butanoate metabolism	SOG009085.OG0008919	K18369	Alcohol dehydrogenase	shell	1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1	2	0
+ko00620	Pyruvate metabolism	SOG009086.OG0008920	K01759		shell	1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,0	2	0
+ko00030	Pentose phosphate pathway	SOG009102.OG0008936	K00616	Transaldolase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00710	Carbon fixation by Calvin cycle	SOG009102.OG0008936	K00616	Transaldolase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00230	Purine metabolism	SOG009108.OG0008942	K18532	Adenylate kinase isoenzyme 6 homolog HBR1	shell	1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,1	2	0
+ko00670	One carbon pool by folate	SOG009137.OG0008971	K01934	5-formyltetrahydrofolate cyclo-ligase	shell	1,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1	2	0
+ko00190	Oxidative phosphorylation	SOG009156.OG0008987	K01549	ATP synthase subunit e, mitochondrial	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00906	Carotenoid biosynthesis	SOG009172.OG0009002	K17842	Carotenoid dioxygenase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00900	Terpenoid backbone biosynthesis	SOG009189.OG0009019	K00021	3-hydroxy-3-methylglutaryl-coenzyme A reductase 2	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00051	Fructose and mannose metabolism	SOG009204.OG0009034	K00846	Ketohexokinase	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00621	Dioxin degradation	SOG009208.OG0009038	K00480	FAD-dependent monooxygenase OpS4	shell	1,1,1,1,0,1,1,0,1,1,2,1,1,1,1,1	2	1
+ko00624	Polycyclic aromatic hydrocarbon degradation	SOG009208.OG0009038	K00480	FAD-dependent monooxygenase OpS4	shell	1,1,1,1,0,1,1,0,1,1,2,1,1,1,1,1	2	1
+ko00626	Naphthalene degradation	SOG009208.OG0009038	K00480	FAD-dependent monooxygenase OpS4	shell	1,1,1,1,0,1,1,0,1,1,2,1,1,1,1,1	2	1
+ko00190	Oxidative phosphorylation	SOG009227.OG0009057	K00419	Cytochrome b-c1 complex subunit 9, mitochondrial	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00404	Staurosporine biosynthesis	SOG009235.OG0009065	K18281	Nonribosomal peptide synthetase 9	shell	1,1,0,1,1,1,1,1,1,1,1,1,1,1,0,1	2	0
+ko00404	Staurosporine biosynthesis	SOG009236.OG0009066	K18281	Nonribosomal peptide synthetase anaPS	shell	1,1,0,1,1,1,1,1,1,1,1,1,1,1,0,1	2	0
+ko00270	Cysteine and methionine metabolism	SOG009279.OG0009109	K01738	Cysteine synthase B	shell	1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0	2	0
+ko00920	Sulfur metabolism	SOG009279.OG0009109	K01738	Cysteine synthase B	shell	1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0	2	0
+ko00190	Oxidative phosphorylation	SOG009280.OG0009110	K02143	ATP synthase subunit K, mitochondrial	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00510	N-Glycan biosynthesis	SOG009281.OG0009111	K09659	Dolichol-phosphate mannosyltransferase subunit 3	softcore	1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1	1	0
+ko00051	Fructose and mannose metabolism	SOG009292.OG0009122	K17742	NADP-dependent mannitol dehydrogenase	shell	1,1,1,1,1,1,1,1,0,1,1,0,1,1,1,0	3	0
+ko00600	Sphingolipid metabolism	SOG009312.OG0009139	K01117		shell	1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,1	2	0
+ko00403	Indole diterpene alkaloid biosynthesis	SOG009327.OG0009154	K18387	Terpene cyclase esdpB	shell	1,1,1,1,1,1,1,1,0,1,1,0,1,1,1,0	3	0
+ko00460	Cyanoamino acid metabolism	SOG009351.OG0009177	K05349	Probable beta-glucosidase G	shell	1,1,0,1,0,1,1,1,1,1,1,1,0,1,1,1	3	0
+ko00500	Starch and sucrose metabolism	SOG009351.OG0009177	K05349	Probable beta-glucosidase G	shell	1,1,0,1,0,1,1,1,1,1,1,1,0,1,1,1	3	0
+ko00946	Degradation of flavonoids	SOG009351.OG0009177	K05349	Probable beta-glucosidase G	shell	1,1,0,1,0,1,1,1,1,1,1,1,0,1,1,1	3	0
+ko00999	Biosynthesis of various plant secondary metabolites	SOG009351.OG0009177	K05349	Probable beta-glucosidase G	shell	1,1,0,1,0,1,1,1,1,1,1,1,0,1,1,1	3	0
+ko00010	Glycolysis / Gluconeogenesis	SOG009360.OG0009185	K01785	Epimerase FSL3	shell	1,1,0,1,0,1,1,1,1,1,0,1,1,1,1,1	3	0
+ko00052	Galactose metabolism	SOG009360.OG0009185	K01785	Epimerase FSL3	shell	1,1,0,1,0,1,1,1,1,1,0,1,1,1,1,1	3	0
+ko00970	Aminoacyl-tRNA biosynthesis	SOG009364.OG0009189	K01868	Probable threonine--tRNA ligase, mitochondrial	shell	1,1,1,1,0,1,1,1,1,1,1,1,0,0,1,1	3	0
+ko00190	Oxidative phosphorylation	SOG009375.OG0009200	K03940	NADH-ubiquinone oxidoreductase 19.3 kDa subunit, mitochondrial	shell	1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1	2	0
+ko00280	Valine, leucine and isoleucine degradation	SOG009395.OG0009219	K00140	Methylmalonate-semialdehyde/malonate-semialdehyde dehydrogenase [acylating], mitochondrial	shell	1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1	2	0
+ko00410	beta-Alanine metabolism	SOG009395.OG0009219	K00140	Methylmalonate-semialdehyde/malonate-semialdehyde dehydrogenase [acylating], mitochondrial	shell	1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1	2	0
+ko00562	Inositol phosphate metabolism	SOG009395.OG0009219	K00140	Methylmalonate-semialdehyde/malonate-semialdehyde dehydrogenase [acylating], mitochondrial	shell	1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1	2	0
+ko00640	Propanoate metabolism	SOG009395.OG0009219	K00140	Methylmalonate-semialdehyde/malonate-semialdehyde dehydrogenase [acylating], mitochondrial	shell	1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1	2	0
+ko00362	Benzoate degradation	SOG009396.OG0009220	K14333	Salicylate decarboxylase	shell	1,1,0,1,1,1,1,1,1,1,1,1,0,1,1,1	2	0
+ko00627	Aminobenzoate degradation	SOG009396.OG0009220	K14333	Salicylate decarboxylase	shell	1,1,0,1,1,1,1,1,1,1,1,1,0,1,1,1	2	0
+ko00650	Butanoate metabolism	SOG009413.OG0009234	K00004		shell	0,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1	3	0
+ko00620	Pyruvate metabolism	SOG009416.OG0009237	K01512	Acylphosphatase	shell	0,1,1,1,1,1,1,1,1,1,1,1,0,1,1,0	3	0
+ko00627	Aminobenzoate degradation	SOG009416.OG0009237	K01512	Acylphosphatase	shell	0,1,1,1,1,1,1,1,1,1,1,1,0,1,1,0	3	0
+ko00071	Fatty acid degradation	SOG009419.OG0009240	K13239	Delta(3,5)-Delta(2,4)-dienoyl-CoA isomerase	shell	0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,1	3	0
+ko00500	Starch and sucrose metabolism	SOG009430.OG0009248	K01176	4-alpha-glucanotransferase agtA	shell	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	4	0
+ko00790	Folate biosynthesis	SOG009455.OG0009268	K01495	GTP cyclohydrolase 1	shell	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	4	0
+ko00975	Biosynthesis of various siderophores	SOG009470.OG0009283	K22152	Nonribosomal peptide synthetase ungA	shell	1,1,1,1,1,1,1,1,0,0,1,1,1,0,1,0	4	0
+ko00600	Sphingolipid metabolism	SOG009471.OG0009284	K04711	Alkaline ceramidase YPC1	shell	1,1,1,1,0,1,1,1,0,0,1,1,1,1,1,0	4	0
+ko00400	Phenylalanine, tyrosine and tryptophan biosynthesis	SOG009478.OG0009291	K04518	Bifunctional chorismate mutase/prephenate dehydratase / Chorismate mutase / Prephenate dehydratase	shell	1,0,1,1,1,0,1,1,1,1,1,1,1,1,0,0	4	0
+ko00790	Folate biosynthesis	SOG009481.OG0009294	K01724	Pterin-4-alpha-carbinolamine dehydratase	shell	1,1,0,1,1,1,1,0,1,1,0,1,1,1,1,1	3	0
+ko00260	Glycine, serine and threonine metabolism	SOG009488.OG0009301	K00276	Peroxisomal primary amine oxidase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00350	Tyrosine metabolism	SOG009488.OG0009301	K00276	Peroxisomal primary amine oxidase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00360	Phenylalanine metabolism	SOG009488.OG0009301	K00276	Peroxisomal primary amine oxidase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00410	beta-Alanine metabolism	SOG009488.OG0009301	K00276	Peroxisomal primary amine oxidase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00950	Isoquinoline alkaloid biosynthesis	SOG009488.OG0009301	K00276	Peroxisomal primary amine oxidase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00960	Tropane, piperidine and pyridine alkaloid biosynthesis	SOG009488.OG0009301	K00276	Peroxisomal primary amine oxidase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00330	Arginine and proline metabolism	SOG009489.OG0009302	K01581	Ornithine decarboxylase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00480	Glutathione metabolism	SOG009489.OG0009302	K01581	Ornithine decarboxylase	shell	1,1,0,0,0,2,0,0,1,2,0,1,1,1,0,1	7	2
+ko00010	Glycolysis / Gluconeogenesis	SOG009498.OG0009311	K01785	Epimerase FSL3	shell	1,1,0,1,0,1,1,0,1,1,1,1,1,1,1,1	3	0
+ko00052	Galactose metabolism	SOG009498.OG0009311	K01785	Epimerase FSL3	shell	1,1,0,1,0,1,1,0,1,1,1,1,1,1,1,1	3	0
+ko00750	Vitamin B6 metabolism	SOG009502.OG0009315	K05275	Aldo-keto reductase FVEG_12638	shell	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	4	0
+ko00261	Monobactam biosynthesis	SOG009509.OG0009322	K01714	4-hydroxy-tetrahydrodipicolinate synthase	shell	1,1,1,1,1,1,1,1,1,0,0,0,1,1,1,0	4	0
+ko00300	Lysine biosynthesis	SOG009509.OG0009322	K01714	4-hydroxy-tetrahydrodipicolinate synthase	shell	1,1,1,1,1,1,1,1,1,0,0,0,1,1,1,0	4	0
+ko00563	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	SOG009535.OG0009346	K03858	Phosphatidylinositol N-acetylglucosaminyltransferase subunit gpi15	shell	0,1,1,0,1,1,1,1,1,1,0,1,0,1,1,1	4	0
+ko00640	Propanoate metabolism	SOG009557.OG0009365	K01720	Alkylcitrate dehydratase phiI	shell	1,1,0,1,1,1,1,1,0,1,0,0,1,1,1,1	4	0
+ko00500	Starch and sucrose metabolism	SOG009622.OG0009422	K01210	Glucan 1,3-beta-glucosidase	shell	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	5	0
+ko00190	Oxidative phosphorylation	SOG009637.OG0009434	K02153	V-type proton ATPase subunit e	shell	0,1,0,1,1,0,1,1,1,1,1,1,1,1,0,1	4	0
+ko00250	Alanine, aspartate and glutamate metabolism	SOG009686.OG0009477	K00135	Glutarate-semialdehyde dehydrogenase	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00310	Lysine degradation	SOG009686.OG0009477	K00135	Glutarate-semialdehyde dehydrogenase	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00350	Tyrosine metabolism	SOG009686.OG0009477	K00135	Glutarate-semialdehyde dehydrogenase	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00650	Butanoate metabolism	SOG009686.OG0009477	K00135	Glutarate-semialdehyde dehydrogenase	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00760	Nicotinate and nicotinamide metabolism	SOG009686.OG0009477	K00135	Glutarate-semialdehyde dehydrogenase	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00250	Alanine, aspartate and glutamate metabolism	SOG009687.OG0009477	K00135	Succinate-semialdehyde dehydrogenase [NADP(+)] 1	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00310	Lysine degradation	SOG009687.OG0009477	K00135	Succinate-semialdehyde dehydrogenase [NADP(+)] 1	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00350	Tyrosine metabolism	SOG009687.OG0009477	K00135	Succinate-semialdehyde dehydrogenase [NADP(+)] 1	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00650	Butanoate metabolism	SOG009687.OG0009477	K00135	Succinate-semialdehyde dehydrogenase [NADP(+)] 1	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00760	Nicotinate and nicotinamide metabolism	SOG009687.OG0009477	K00135	Succinate-semialdehyde dehydrogenase [NADP(+)] 1	shell	0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00564	Glycerophospholipid metabolism	SOG009702.OG0009487	K06123	Short-chain dehydrogenase virD	shell	1,1,1,0,1,0,0,0,1,0,1,1,1,1,1,1	5	0
+ko00565	Ether lipid metabolism	SOG009702.OG0009487	K06123	Short-chain dehydrogenase virD	shell	1,1,1,0,1,0,0,0,1,0,1,1,1,1,1,1	5	0
+ko00450	Selenocompound metabolism	SOG009722.OG0009504	K01874	Probable methionine--tRNA ligase, cytoplasmic	shell	1,1,0,0,1,0,0,0,1,1,1,1,1,1,1,1	5	0
+ko00970	Aminoacyl-tRNA biosynthesis	SOG009722.OG0009504	K01874	Probable methionine--tRNA ligase, cytoplasmic	shell	1,1,0,0,1,0,0,0,1,1,1,1,1,1,1,1	5	0
+ko00904	Diterpenoid biosynthesis	SOG009757.OG0009535	K20657	Pimaradiene synthase pbcA	shell	0,1,1,1,1,1,1,1,1,1,0,0,0,0,0,1	6	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG009786.OG0009560	K01183		shell	1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG009787.OG0009560	K01183		shell	0,0,0,1,1,1,1,1,0,0,1,0,0,0,0,0	10	0
+ko00190	Oxidative phosphorylation	SOG009790.OG0009563	K02149	V-type proton ATPase subunit D	shell	1,1,0,1,1,1,1,0,0,1,1,0,1,1,0,0	6	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG009818.OG0009588	K20844	Probable alpha-L-arabinofuranosidase B	shell	1,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1	7	0
+ko00500	Starch and sucrose metabolism	SOG009865.OG0009631	K01176		shell	1,1,0,1,1,0,1,1,0,0,1,0,0,1,1,0	7	0
+ko00966	Glucosinolate metabolism	SOG009880.OG0009644	K22314	Glutamine amidotransferase-like protein chyE	shell	1,1,1,0,0,0,0,0,0,1,1,1,1,1,1,0	7	0
+ko00350	Tyrosine metabolism	SOG009886.OG0009650	K02510	Hydroxypyruvate/pyruvate aldolase	shell	1,1,1,0,0,0,0,0,0,1,1,1,1,1,1,0	7	0
+ko00260	Glycine, serine and threonine metabolism	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00330	Arginine and proline metabolism	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00340	Histidine metabolism	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00350	Tyrosine metabolism	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00360	Phenylalanine metabolism	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00380	Tryptophan metabolism	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00950	Isoquinoline alkaloid biosynthesis	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00982	Drug metabolism	SOG009892.OG0009656	K00274	Amine oxidase [flavin-containing]	shell	1,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1	8	0
+ko00030	Pentose phosphate pathway	SOG009897.OG0009661	K00851	Probable gluconokinase	shell	1,0,1,0,0,0,0,0,1,2,0,1,0,1,0,1	9	1
+ko00620	Pyruvate metabolism	SOG009899.OG0009663	K00102	D-lactate dehydrogenase [cytochrome], mitochondrial	shell	1,0,1,0,0,0,0,0,1,2,0,1,0,1,0,1	9	1
+ko00040	Pentose and glucuronate interconversions	SOG009905.OG0009668	K01051		shell	1,1,0,1,1,1,0,1,0,0,0,0,1,1,1,0	7	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG009918.OG0009681	K01183	Chitinase Dda_7450	shell	1,0,1,0,0,1,0,0,1,1,0,0,1,1,0,1	8	0
+ko00860	Porphyrin metabolism	SOG009942.OG0009700	K00522	Ferritin-2, chloroplastic	shell	0,0,1,1,0,0,0,1,1,1,1,1,0,0,1,0	8	0
+ko00500	Starch and sucrose metabolism	SOG009948.OG0009706	K01210		shell	0,0,0,1,0,1,1,0,1,1,1,1,1,0,1,0	7	0
+ko00621	Dioxin degradation	SOG009970.OG0009728	K00480		shell	1,0,0,0,1,1,0,0,1,0,1,0,0,1,0,1	9	0
+ko00624	Polycyclic aromatic hydrocarbon degradation	SOG009970.OG0009728	K00480		shell	1,0,0,0,1,1,0,0,1,0,1,0,0,1,0,1	9	0
+ko00626	Naphthalene degradation	SOG009970.OG0009728	K00480		shell	1,0,0,0,1,1,0,0,1,0,1,0,0,1,0,1	9	0
+ko00010	Glycolysis / Gluconeogenesis	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00053	Ascorbate and aldarate metabolism	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00071	Fatty acid degradation	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00280	Valine, leucine and isoleucine degradation	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00310	Lysine degradation	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00330	Arginine and proline metabolism	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00340	Histidine metabolism	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00380	Tryptophan metabolism	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00410	beta-Alanine metabolism	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00561	Glycerolipid metabolism	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00620	Pyruvate metabolism	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00625	Chloroalkane and chloroalkene degradation	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00770	Pantothenate and CoA biosynthesis	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00903	Limonene degradation	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00981	Insect hormone biosynthesis	SOG009995.OG0009749	K00128	Aldehyde dehydrogenase 1A1	shell	1,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0	9	0
+ko00620	Pyruvate metabolism	SOG009997.OG0009751	K00467	FMN-dependent alpha-hydroxy acid dehydrogenase qulF	shell	1,1,0,0,1,0,1,1,1,0,0,0,1,1,0,0	8	0
+ko00010	Glycolysis / Gluconeogenesis	SOG009999.OG0009753	K00844	Hexokinase	shell	1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1	8	0
+ko00051	Fructose and mannose metabolism	SOG009999.OG0009753	K00844	Hexokinase	shell	1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1	8	0
+ko00052	Galactose metabolism	SOG009999.OG0009753	K00844	Hexokinase	shell	1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1	8	0
+ko00500	Starch and sucrose metabolism	SOG009999.OG0009753	K00844	Hexokinase	shell	1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1	8	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG009999.OG0009753	K00844	Hexokinase	shell	1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1	8	0
+ko00521	Streptomycin biosynthesis	SOG009999.OG0009753	K00844	Hexokinase	shell	1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1	8	0
+ko00524	Neomycin, kanamycin and gentamicin biosynthesis	SOG009999.OG0009753	K00844	Hexokinase	shell	1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1	8	0
+ko00790	Folate biosynthesis	SOG010007.OG0009761	K03750	Molybdopterin biosynthesis protein CNX1 / Molybdopterin molybdenumtransferase / Molybdopterin adenylyltransferase	shell	0,1,1,1,0,1,1,1,0,0,1,0,0,0,0,0	9	0
+ko00040	Pentose and glucuronate interconversions	SOG010022.OG0009776	K01213	Probable exopolygalacturonase X	shell	0,1,0,1,0,1,0,1,0,0,1,0,1,1,0,0	9	0
+ko00350	Tyrosine metabolism	SOG010028.OG0009782	K00505	N-acetyl-6-hydroxytryptophan oxidase ivoB	shell	0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0	9	0
+ko00950	Isoquinoline alkaloid biosynthesis	SOG010028.OG0009782	K00505	N-acetyl-6-hydroxytryptophan oxidase ivoB	shell	0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0	9	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG010079.OG0009828	K01207	Beta-hexosaminidase	shell	1,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	10	0
+ko00531	Glycosaminoglycan degradation	SOG010079.OG0009828	K01207	Beta-hexosaminidase	shell	1,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	10	0
+ko00260	Glycine, serine and threonine metabolism	SOG010099.OG0009848	K17103	CDP-diacylglycerol--serine O-phosphatidyltransferase	shell	1,0,0,0,1,1,0,1,0,0,0,0,1,1,0,1	9	0
+ko00564	Glycerophospholipid metabolism	SOG010099.OG0009848	K17103	CDP-diacylglycerol--serine O-phosphatidyltransferase	shell	1,0,0,0,1,1,0,1,0,0,0,0,1,1,0,1	9	0
+ko00564	Glycerophospholipid metabolism	SOG010102.OG0009851	K06123	NADPH-dependent 1-acyldihydroxyacetone phosphate reductase	shell	1,1,0,1,0,1,0,0,0,0,0,0,0,1,1,1	9	0
+ko00565	Ether lipid metabolism	SOG010102.OG0009851	K06123	NADPH-dependent 1-acyldihydroxyacetone phosphate reductase	shell	1,1,0,1,0,1,0,0,0,0,0,0,0,1,1,1	9	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG010120.OG0009868	K01183	Endochitinase B1	shell	0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0	14	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG010121.OG0009868	K01183	Endochitinase B1	shell	0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0	14	0
+ko00480	Glutathione metabolism	SOG010139.OG0009886	K00799	Uncharacterized GST-like protein SMU_1296	shell	0,1,1,0,0,0,1,0,0,0,1,0,0,1,1,0	10	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG010139.OG0009886	K00799	Uncharacterized GST-like protein SMU_1296	shell	0,1,1,0,0,0,1,0,0,0,1,0,0,1,1,0	10	0
+ko00982	Drug metabolism	SOG010139.OG0009886	K00799	Uncharacterized GST-like protein SMU_1296	shell	0,1,1,0,0,0,1,0,0,0,1,0,0,1,1,0	10	0
+ko00983	Drug metabolism	SOG010139.OG0009886	K00799	Uncharacterized GST-like protein SMU_1296	shell	0,1,1,0,0,0,1,0,0,0,1,0,0,1,1,0	10	0
+ko00062	Fatty acid elongation	SOG010147.OG0009894	K10703		shell	0,0,1,0,0,1,0,0,0,1,0,1,0,0,1,1	10	0
+ko00621	Dioxin degradation	SOG010172.OG0009920	K00480		shell	0,0,0,1,1,0,0,1,0,1,0,0,1,1,0,1	9	0
+ko00624	Polycyclic aromatic hydrocarbon degradation	SOG010172.OG0009920	K00480		shell	0,0,0,1,1,0,0,1,0,1,0,0,1,1,0,1	9	0
+ko00626	Naphthalene degradation	SOG010172.OG0009920	K00480		shell	0,0,0,1,1,0,0,1,0,1,0,0,1,1,0,1	9	0
+ko00240	Pyrimidine metabolism	SOG010173.OG0009921	K01465	Probable dihydroorotase	shell	0,0,0,1,1,0,1,0,0,1,0,1,0,0,1,1	9	0
+ko00590	Arachidonic acid metabolism	SOG010174.OG0009922	K01254	Leucine aminopeptidase 2	shell	0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,1	9	0
+ko00790	Folate biosynthesis	SOG010186.OG0009932	K06897	7,8-dihydropterin-6-methyl-4-(beta-D-ribofuranosyl)-aminobenzene-5'-phosphate synthase	shell	1,1,0,1,0,1,0,0,0,0,0,0,1,1,0,0	10	0
+ko00623	Toluene degradation	SOG010189.OG0009935	K03380	FAD-dependent monooxygenase imqC	shell	1,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0	11	0
+ko00627	Aminobenzoate degradation	SOG010189.OG0009935	K03380	FAD-dependent monooxygenase imqC	shell	1,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0	11	0
+ko00630	Glyoxylate and dicarboxylate metabolism	SOG010197.OG0009943	K11517	Oxidase FUB9	shell	1,1,1,0,0,0,0,0,0,0,0,0,1,1,1,0	10	0
+ko00061	Fatty acid biosynthesis	SOG010336.OG0010078	K00059	Hydroxynaphthalene reductase arp2	shell	1,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0	11	0
+ko00333	Prodigiosin biosynthesis	SOG010336.OG0010078	K00059	Hydroxynaphthalene reductase arp2	shell	1,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0	11	0
+ko00780	Biotin metabolism	SOG010336.OG0010078	K00059	Hydroxynaphthalene reductase arp2	shell	1,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0	11	0
+ko00514	Other types of O-glycan biosynthesis	SOG010339.OG0010081	K18134	EGF domain-specific O-linked N-acetylglucosamine transferase	shell	1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0	12	0
+ko00640	Propanoate metabolism	SOG010343.OG0010085	K03417	Phosphoenolpyruvate phosphomutase	shell	1,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0	11	0
+ko00362	Benzoate degradation	SOG010348.OG0010089	K07824	Cytochrome P450 monooxygenase astJ	shell	0,1,0,0,1,0,0,0,0,0,0,0,1,1,1,0	11	0
+ko00627	Aminobenzoate degradation	SOG010348.OG0010089	K07824	Cytochrome P450 monooxygenase astJ	shell	0,1,0,0,1,0,0,0,0,0,0,0,1,1,1,0	11	0
+ko00230	Purine metabolism	SOG010352.OG0010093	K01756	Adenylosuccinate lyase	shell	0,1,0,1,0,0,1,0,0,0,0,0,1,0,1,0	11	0
+ko00250	Alanine, aspartate and glutamate metabolism	SOG010352.OG0010093	K01756	Adenylosuccinate lyase	shell	0,1,0,1,0,0,1,0,0,0,0,0,1,0,1,0	11	0
+ko00051	Fructose and mannose metabolism	SOG010403.OG0010145	K17497	Phosphomannomutase	shell	0,0,0,1,0,1,1,1,0,0,0,0,1,0,0,0	11	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG010403.OG0010145	K17497	Phosphomannomutase	shell	0,0,0,1,0,1,1,1,0,0,0,0,1,0,0,0	11	0
+ko00909	Sesquiterpenoid and triterpenoid biosynthesis	SOG010444.OG0010185	K12249	Trichodiene synthase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	12	0
+ko00061	Fatty acid biosynthesis	SOG010478.OG0010220	K00059	NADPH-dependent aldehyde reductase 2, chloroplastic	shell	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	11	0
+ko00333	Prodigiosin biosynthesis	SOG010478.OG0010220	K00059	NADPH-dependent aldehyde reductase 2, chloroplastic	shell	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	11	0
+ko00780	Biotin metabolism	SOG010478.OG0010220	K00059	NADPH-dependent aldehyde reductase 2, chloroplastic	shell	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	11	0
+ko00400	Phenylalanine, tyrosine and tryptophan biosynthesis	SOG010532.OG0010273	K03785	Abscisic acid cluster transcription factor abl7	shell	0,1,0,0,0,0,1,0,1,0,1,0,0,0,0,0	12	0
+ko00460	Cyanoamino acid metabolism	SOG010565.OG0010307	K05349	Probable beta-glucosidase G	shell	0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,1	12	0
+ko00500	Starch and sucrose metabolism	SOG010565.OG0010307	K05349	Probable beta-glucosidase G	shell	0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,1	12	0
+ko00946	Degradation of flavonoids	SOG010565.OG0010307	K05349	Probable beta-glucosidase G	shell	0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,1	12	0
+ko00999	Biosynthesis of various plant secondary metabolites	SOG010565.OG0010307	K05349	Probable beta-glucosidase G	shell	0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,1	12	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG010574.OG0010316	K01253	Putative epoxide hydrolase	shell	0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0	13	0
+ko00230	Purine metabolism	SOG010577.OG0010319	K01488		shell	0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,1	12	0
+ko00760	Nicotinate and nicotinamide metabolism	SOG010586.OG0010328	K01950	Glutamine-dependent NAD(+) synthetase	shell	0,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0	12	0
+ko00052	Galactose metabolism	SOG010588.OG0010330	K01190	Beta-glucuronidase	shell	0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0	12	0
+ko00511	Other glycan degradation	SOG010588.OG0010330	K01190	Beta-glucuronidase	shell	0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0	12	0
+ko00600	Sphingolipid metabolism	SOG010588.OG0010330	K01190	Beta-glucuronidase	shell	0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0	12	0
+ko00620	Pyruvate metabolism	SOG010595.OG0010337	K01759	Lactoylglutathione lyase	shell	0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0	12	0
+ko00330	Arginine and proline metabolism	SOG010611.OG0010353	K18384	Trans-L-3-hydroxyproline dehydratase	shell	0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0	12	0
+ko00750	Vitamin B6 metabolism	SOG010655.OG0010398	K05275	Aldo-keto reductase FPSE_08125	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	12	0
+ko00750	Vitamin B6 metabolism	SOG010656.OG0010399	K05275	Aldo-keto reductase FVEG_12638	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	12	0
+ko00620	Pyruvate metabolism	SOG010658.OG0010401	K00102	D-lactate dehydrogenase, mitochondrial	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	12	0
+ko00541	Biosynthesis of various nucleotide sugars	SOG010685.OG0010428	K02805	dTDP-4-amino-4,6-dideoxygalactose transaminase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	12	0
+ko00260	Glycine, serine and threonine metabolism	SOG010690.OG0010433	K20498	D-serine dehydratase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	12	0
+ko00470	D-Amino acid metabolism	SOG010690.OG0010433	K20498	D-serine dehydratase	shell	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	12	0
+ko00563	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	SOG010698.OG0010441	K07542	GPI mannosyltransferase 2	shell	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0	12	0
+ko00030	Pentose phosphate pathway	SOG010710.OG0010453	K01621	Probable phosphoketolase	shell	1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0	13	0
+ko00010	Glycolysis / Gluconeogenesis	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00071	Fatty acid degradation	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00350	Tyrosine metabolism	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00620	Pyruvate metabolism	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00625	Chloroalkane and chloroalkene degradation	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00626	Naphthalene degradation	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00830	Retinol metabolism	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00982	Drug metabolism	SOG010756.OG0010503	K13953	Alcohol dehydrogenase 1	shell	0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0	13	0
+ko00240	Pyrimidine metabolism	SOG010765.OG0010513	K01520	Deoxyuridine 5'-triphosphate nucleotidohydrolase	shell	0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0	14	0
+ko00983	Drug metabolism	SOG010765.OG0010513	K01520	Deoxyuridine 5'-triphosphate nucleotidohydrolase	shell	0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0	14	0
+ko00909	Sesquiterpenoid and triterpenoid biosynthesis	SOG010792.OG0010543	K06045	Squalene hopane cyclase afumA	shell	0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00230	Purine metabolism	SOG010805.OG0010559	K00988	Protein APA1 / Diadenosine 5',5'''-P1,P4-tetraphosphate phosphorylase 1	shell	0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0	14	0
+ko00920	Sulfur metabolism	SOG010805.OG0010559	K00988	Protein APA1 / Diadenosine 5',5'''-P1,P4-tetraphosphate phosphorylase 1	shell	0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0	14	0
+ko00430	Taurine and hypotaurine metabolism	SOG010839.OG0010595	K00681	Glutathione hydrolase proenzyme / Glutathione hydrolase heavy chain / Glutathione hydrolase light chain	shell	0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0	13	0
+ko00460	Cyanoamino acid metabolism	SOG010839.OG0010595	K00681	Glutathione hydrolase proenzyme / Glutathione hydrolase heavy chain / Glutathione hydrolase light chain	shell	0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0	13	0
+ko00480	Glutathione metabolism	SOG010839.OG0010595	K00681	Glutathione hydrolase proenzyme / Glutathione hydrolase heavy chain / Glutathione hydrolase light chain	shell	0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0	13	0
+ko00600	Sphingolipid metabolism	SOG010842.OG0010598	K12350	Sphingomyelin phosphodiesterase 1	shell	0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0	14	0
+ko00627	Aminobenzoate degradation	SOG010843.OG0010599	K01101	Phosphoglycolate phosphatase	shell	0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1	13	0
+ko00220	Arginine biosynthesis	SOG010851.OG0010607	K01425		shell	0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0	13	0
+ko00250	Alanine, aspartate and glutamate metabolism	SOG010851.OG0010607	K01425		shell	0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0	13	0
+ko00470	D-Amino acid metabolism	SOG010851.OG0010607	K01425		shell	0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0	13	0
+ko00980	Metabolism of xenobiotics by cytochrome P450	SOG010860.OG0010616	K01253	Putative epoxide hydrolase	shell	0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0	13	0
+ko00330	Arginine and proline metabolism	SOG010883.OG0010642	K01426	Acetamidase	shell	0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0	13	0
+ko00360	Phenylalanine metabolism	SOG010883.OG0010642	K01426	Acetamidase	shell	0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0	13	0
+ko00380	Tryptophan metabolism	SOG010883.OG0010642	K01426	Acetamidase	shell	0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0	13	0
+ko00627	Aminobenzoate degradation	SOG010883.OG0010642	K01426	Acetamidase	shell	0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0	13	0
+ko00643	Styrene degradation	SOG010883.OG0010642	K01426	Acetamidase	shell	0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0	13	0
+ko00030	Pentose phosphate pathway	SOG010889.OG0010648	K00616		shell	0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0	13	0
+ko00710	Carbon fixation by Calvin cycle	SOG010889.OG0010648	K00616		shell	0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0	13	0
+ko00380	Tryptophan metabolism	SOG010912.OG0010671	K03781	Peroxisomal catalase	shell	0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0	13	0
+ko00630	Glyoxylate and dicarboxylate metabolism	SOG010912.OG0010671	K03781	Peroxisomal catalase	shell	0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0	13	0
+ko00290	Valine, leucine and isoleucine biosynthesis	SOG010934.OG0010693	K01687	D-xylonate dehydratase	shell	1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00770	Pantothenate and CoA biosynthesis	SOG010934.OG0010693	K01687	D-xylonate dehydratase	shell	1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00040	Pentose and glucuronate interconversions	SOG010985.OG0010746	K01628	4-hydroxy-3-prenylphenylpyruvate oxygenase/4-hydroxy-3-prenylbenzoate synthase	shell	0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0	14	0
+ko00051	Fructose and mannose metabolism	SOG010985.OG0010746	K01628	4-hydroxy-3-prenylphenylpyruvate oxygenase/4-hydroxy-3-prenylbenzoate synthase	shell	0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0	14	0
+ko00230	Purine metabolism	SOG011007.OG0010789	K01939	Adenylosuccinate synthetase	shell	0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00250	Alanine, aspartate and glutamate metabolism	SOG011007.OG0010789	K01939	Adenylosuccinate synthetase	shell	0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00260	Glycine, serine and threonine metabolism	SOG011052.OG0011105	K00276		shell	0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00350	Tyrosine metabolism	SOG011052.OG0011105	K00276		shell	0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00360	Phenylalanine metabolism	SOG011052.OG0011105	K00276		shell	0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00410	beta-Alanine metabolism	SOG011052.OG0011105	K00276		shell	0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00950	Isoquinoline alkaloid biosynthesis	SOG011052.OG0011105	K00276		shell	0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00960	Tropane, piperidine and pyridine alkaloid biosynthesis	SOG011052.OG0011105	K00276		shell	0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0	14	0
+ko00760	Nicotinate and nicotinamide metabolism	SOG011054.OG0011107	K00323	NAD(P) transhydrogenase subunit alpha	shell	0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0	14	0
+ko00621	Dioxin degradation	SOG011071.OG0011125	K00480	FAD-dependent monooxygenase cfoG	shell	0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0	14	0
+ko00624	Polycyclic aromatic hydrocarbon degradation	SOG011071.OG0011125	K00480	FAD-dependent monooxygenase cfoG	shell	0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0	14	0
+ko00626	Naphthalene degradation	SOG011071.OG0011125	K00480	FAD-dependent monooxygenase cfoG	shell	0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0	14	0
+ko00020	Citrate cycle (TCA cycle)	SOG011086.OG0011145	K01899	Succinate--CoA ligase [ADP-forming] subunit beta	shell	0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0	14	0
+ko00640	Propanoate metabolism	SOG011086.OG0011145	K01899	Succinate--CoA ligase [ADP-forming] subunit beta	shell	0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0	14	0
+ko00010	Glycolysis / Gluconeogenesis	SOG011090.OG0011151	K00002	Alcohol dehydrogenase 1	shell	0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1	14	0
+ko00040	Pentose and glucuronate interconversions	SOG011090.OG0011151	K00002	Alcohol dehydrogenase 1	shell	0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1	14	0
+ko00053	Ascorbate and aldarate metabolism	SOG011090.OG0011151	K00002	Alcohol dehydrogenase 1	shell	0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1	14	0
+ko00561	Glycerolipid metabolism	SOG011090.OG0011151	K00002	Alcohol dehydrogenase 1	shell	0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1	14	0
+ko00620	Pyruvate metabolism	SOG011090.OG0011151	K00002	Alcohol dehydrogenase 1	shell	0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1	14	0
+ko00930	Caprolactam degradation	SOG011090.OG0011151	K00002	Alcohol dehydrogenase 1	shell	0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1	14	0
+ko00680	Methane metabolism	SOG011104.OG0011171	K17100	Dihydroxyacetone synthase	shell	0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0	14	0
+ko00520	Amino sugar and nucleotide sugar metabolism	SOG011130.OG0011211	K01183		shell	0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0	14	0
+ko00040	Pentose and glucuronate interconversions	SOG011139.OG0011220	K17818	D-arabinitol dehydrogenase 1	shell	0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0	14	0
+ko00460	Cyanoamino acid metabolism	SOG011159.OG0011243	K10675	Cyanide hydratase	shell	0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0	14	0
+ko00460	Cyanoamino acid metabolism	SOG011160.OG0011244	K10675	Cyanide hydratase	shell	0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0	14	0
+ko00130	Ubiquinone and other terpenoid-quinone biosynthesis	SOG011164.OG0011248	K01904	4-coumarate--CoA ligase-like 2	shell	0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0	14	0
+ko00940	Phenylpropanoid biosynthesis	SOG011164.OG0011248	K01904	4-coumarate--CoA ligase-like 2	shell	0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0	14	0
+ko00020	Citrate cycle (TCA cycle)	SOG011181.OG0011265	K01647	Alkylcitrate synthase tstJ	shell	0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1	14	0
+ko00630	Glyoxylate and dicarboxylate metabolism	SOG011181.OG0011265	K01647	Alkylcitrate synthase tstJ	shell	0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1	14	0
+ko00500	Starch and sucrose metabolism	SOG011215.OG0011299	K01176	4-alpha-glucanotransferase aah3	shell	0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0	14	0
+ko00030	Pentose phosphate pathway	SOG011219.OG0011303	K01619	Deoxyribose-phosphate aldolase	shell	0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0	14	0

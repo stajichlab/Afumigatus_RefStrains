@@ -1,0 +1,258 @@
+	name	min	max	range
+M00001	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate	1.000	1.000	0.000
+M00002	Glycolysis, core module involving three-carbon compounds	1.000	1.000	0.000
+M00003	Gluconeogenesis, oxaloacetate => fructose-6P	1.000	1.000	0.000
+M00004	Pentose phosphate pathway (Pentose phosphate cycle)	1.000	1.000	0.000
+M00005	PRPP biosynthesis, ribose-5P => PRPP	1.000	1.000	0.000
+M00006	Pentose phosphate pathway, oxidative phase, glucose-6P => ribulose-5P	1.000	1.000	0.000
+M00007	Pentose phosphate pathway, non-oxidative phase, fructose-6P => ribose-5P	1.000	1.000	0.000
+M00008	Entner-Doudoroff pathway, glucose-6P => glyceraldehyde-3P + pyruvate	0.500	0.500	0.000
+M00009	Citrate cycle (TCA cycle, Krebs cycle)	1.000	1.000	0.000
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	1.000	1.000	0.000
+M00011	Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate	1.000	1.000	0.000
+M00012	Glyoxylate cycle	1.000	1.000	0.000
+M00013	Malonate semialdehyde pathway, propanoyl-CoA => acetyl-CoA	0.800	0.800	0.000
+M00014	Glucuronate pathway (uronate pathway)	0.444	0.444	0.000
+M00015	Proline biosynthesis, glutamate => proline	0.500	1.000	0.500
+M00016	Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine	0.222	0.333	0.111
+M00017	Methionine biosynthesis, aspartate => homoserine => methionine	1.000	1.000	0.000
+M00018	Threonine biosynthesis, aspartate => homoserine => threonine	1.000	1.000	0.000
+M00019	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine	1.000	1.000	0.000
+M00020	Serine biosynthesis, glycerate-3P => serine	1.000	1.000	0.000
+M00021	Cysteine biosynthesis, serine => cysteine	0.500	0.500	0.000
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	1.000	1.000	0.000
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	1.000	1.000	0.000
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	0.500	1.000	0.500
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	1.000	1.000	0.000
+M00026	Histidine biosynthesis, PRPP => histidine	0.833	0.833	0.000
+M00027	GABA (gamma-Aminobutyrate) shunt	1.000	1.000	0.000
+M00028	Ornithine biosynthesis, glutamate => ornithine	0.750	0.750	0.000
+M00029	Urea cycle	0.800	0.800	0.000
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	1.000	1.000	0.000
+M00032	Lysine degradation, lysine => saccharopine => acetoacetyl-CoA	0.167	0.167	0.000
+M00033	Ectoine biosynthesis, aspartate => ectoine	0.400	0.400	0.000
+M00034	Methionine salvage pathway	0.875	0.875	0.000
+M00035	Methionine degradation	1.000	1.000	0.000
+M00036	Leucine degradation, leucine => acetoacetate + acetyl-CoA	1.000	1.000	0.000
+M00037	Melatonin biosynthesis, animals, tryptophan => serotonin => melatonin	0.250	0.250	0.000
+M00038	Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate	0.714	0.714	0.000
+M00039	Monolignol biosynthesis, phenylalanine/tyrosine => monolignol	0.200	0.200	0.000
+M00040	Tyrosine biosynthesis, chorismate => arogenate => tyrosine	0.333	0.333	0.000
+M00042	Catecholamine biosynthesis, tyrosine => dopamine => noradrenaline => adrenaline	0.500	0.500	0.000
+M00044	Tyrosine degradation, tyrosine => homogentisate	1.000	1.000	0.000
+M00046	Pyrimidine degradation, uracil => beta-alanine, thymine => 3-aminoisobutanoate	0.333	0.333	0.000
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	1.000	1.000	0.000
+M00049	Adenine ribonucleotide biosynthesis, IMP => ADP,ATP	1.000	1.000	0.000
+M00050	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP	1.000	1.000	0.000
+M00051	De novo pyrimidine biosynthesis, glutamine (+ PRPP) => UMP	1.000	1.000	0.000
+M00052	Pyrimidine ribonucleotide biosynthesis, UMP => UDP/UTP,CDP/CTP	1.000	1.000	0.000
+M00053	Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP	1.000	1.000	0.000
+M00055	N-glycan precursor biosynthesis	1.000	1.000	0.000
+M00065	GPI-anchor biosynthesis, core oligosaccharide	0.889	0.889	0.000
+M00066	Lactosylceramide biosynthesis	0.500	0.500	0.000
+M00072	N-glycosylation by oligosaccharyltransferase	0.000	0.000	0.000
+M00073	N-glycan precursor trimming	0.750	0.750	0.000
+M00074	N-glycan biosynthesis, high-mannose type	0.714	0.714	0.000
+M00078	Heparan sulfate degradation	0.125	0.125	0.000
+M00079	Keratan sulfate degradation	0.250	0.250	0.000
+M00081	Pectin degradation	1.000	1.000	0.000
+M00082	Fatty acid biosynthesis, initiation	1.000	1.000	0.000
+M00083	Fatty acid biosynthesis, elongation	1.000	1.000	0.000
+M00085	Fatty acid elongation in mitochondria	0.333	0.333	0.000
+M00086	beta-Oxidation, acyl-CoA synthesis	1.000	1.000	0.000
+M00087	beta-Oxidation	0.667	0.667	0.000
+M00088	Ketone body biosynthesis, acetyl-CoA => acetoacetate/3-hydroxybutyrate/acetone	1.000	1.000	0.000
+M00089	Triacylglycerol biosynthesis	1.000	1.000	0.000
+M00090	Phosphatidylcholine (PC) biosynthesis, choline => PC	1.000	1.000	0.000
+M00091	Phosphatidylcholine (PC) biosynthesis, PE => PC	1.000	1.000	0.000
+M00092	Phosphatidylethanolamine (PE) biosynthesis, ethanolamine => PE	1.000	1.000	0.000
+M00093	Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE	1.000	1.000	0.000
+M00094	Ceramide biosynthesis	1.000	1.000	0.000
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	1.000	1.000	0.000
+M00096	C5 isoprenoid biosynthesis, non-mevalonate pathway	0.125	0.125	0.000
+M00098	Acylglycerol degradation	1.000	1.000	0.000
+M00099	Sphingosine biosynthesis	1.000	1.000	0.000
+M00100	Sphingosine degradation	1.000	1.000	0.000
+M00101	Cholesterol biosynthesis, FPP => cholesterol	0.750	0.750	0.000
+M00102	Ergocalciferol biosynthesis, FPP => ergosterol/ergocalciferol	1.000	1.000	0.000
+M00104	Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate	0.333	0.333	0.000
+M00113	Jasmonic acid biosynthesis	0.375	0.375	0.000
+M00114	Ascorbate biosynthesis, plants, fructose-6P => ascorbate	0.375	0.375	0.000
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	0.400	0.600	0.200
+M00117	Ubiquinone biosynthesis, prokaryotes, chorismate (+ polyprenyl-PP) => ubiquinol	0.250	0.250	0.000
+M00118	Glutathione biosynthesis, glutamate => glutathione	1.000	1.000	0.000
+M00119	Pantothenate biosynthesis, valine/L-aspartate => pantothenate	1.000	1.000	0.000
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	1.000	1.000	0.000
+M00121	Heme biosynthesis, plants and bacteria, glutamate => heme	0.800	0.800	0.000
+M00123	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin	1.000	1.000	0.000
+M00124	Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P	0.333	0.333	0.000
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	0.333	0.333	0.000
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	1.000	1.000	0.000
+M00128	Ubiquinone biosynthesis, eukaryotes, 4-hydroxybenzoate + polyprenyl-PP => ubiquinone	0.875	0.875	0.000
+M00129	Ascorbate biosynthesis, animals, glucose-1P => ascorbate	0.714	0.714	0.000
+M00130	Inositol phosphate metabolism, PI=> PIP2 => Ins(1,4,5)P3 => Ins(1,3,4,5)P4	0.750	0.750	0.000
+M00131	Inositol phosphate metabolism, Ins(1,3,4,5)P4 => Ins(1,3,4)P3 => myo-inositol	0.500	0.500	0.000
+M00132	Inositol phosphate metabolism, Ins(1,3,4)P3 => phytate	0.333	0.333	0.000
+M00133	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine	0.500	0.500	0.000
+M00134	Polyamine biosynthesis, arginine => ornithine => putrescine	1.000	1.000	0.000
+M00135	GABA biosynthesis, eukaryotes, putrescine => GABA	0.667	0.667	0.000
+M00137	Flavanone biosynthesis, phenylalanine => naringenin	0.400	0.400	0.000
+M00140	C1-unit interconversion, prokaryotes	0.333	0.333	0.000
+M00141	C1-unit interconversion, eukaryotes	1.000	1.000	0.000
+M00143	NADH dehydrogenase (ubiquinone) Fe-S protein/flavoprotein complex, mitochondria	0.000	0.000	0.000
+M00146	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex	0.000	0.000	0.000
+M00147	NADH dehydrogenase (ubiquinone) 1 beta subcomplex	0.000	0.000	0.000
+M00148	Succinate dehydrogenase (ubiquinone)	1.000	1.000	0.000
+M00151	Cytochrome bc1 complex respiratory unit	0.000	0.000	0.000
+M00152	Cytochrome bc1 complex	0.000	0.000	0.000
+M00154	Cytochrome c oxidase	0.000	0.000	0.000
+M00158	F-type ATPase, eukaryotes	0.000	0.000	0.000
+M00160	V-type ATPase, eukaryotes	0.000	0.000	0.000
+M00165	Reductive pentose phosphate cycle (Calvin cycle)	0.818	0.818	0.000
+M00168	CAM (Crassulacean acid metabolism), dark	0.500	0.500	0.000
+M00169	CAM (Crassulacean acid metabolism), light	0.500	0.500	0.000
+M00170	C4-dicarboxylic acid cycle, phosphoenolpyruvate carboxykinase type	0.750	0.750	0.000
+M00171	C4-dicarboxylic acid cycle, NAD - malic enzyme type	0.571	0.571	0.000
+M00172	C4-dicarboxylic acid cycle, NADP - malic enzyme type	0.250	0.250	0.000
+M00173	Reductive citrate cycle (Arnon-Buchanan cycle)	0.300	0.300	0.000
+M00176	Assimilatory sulfate reduction, sulfate => H2S	1.000	1.000	0.000
+M00307	Pyruvate oxidation, pyruvate => acetyl-CoA	0.000	0.000	0.000
+M00308	Semi-phosphorylative Entner-Doudoroff pathway, gluconate => glycerate-3P	0.400	0.400	0.000
+M00338	Cysteine biosynthesis, homocysteine + serine => cysteine	1.000	1.000	0.000
+M00344	Formaldehyde assimilation, xylulose monophosphate pathway	1.000	1.000	0.000
+M00345	Formaldehyde assimilation, ribulose monophosphate pathway	0.667	0.667	0.000
+M00346	Formaldehyde assimilation, serine pathway	0.444	0.444	0.000
+M00357	Methanogenesis, acetate => methane	0.200	0.200	0.000
+M00364	C10-C20 isoprenoid biosynthesis, bacteria	0.500	0.500	0.000
+M00365	C10-C20 isoprenoid biosynthesis, archaea	0.500	0.500	0.000
+M00366	C10-C20 isoprenoid biosynthesis, plants	0.500	0.500	0.000
+M00367	C10-C20 isoprenoid biosynthesis, non-plant eukaryotes	1.000	1.000	0.000
+M00368	Ethylene biosynthesis, methionine => ethylene	0.333	0.333	0.000
+M00370	Glucosinolate biosynthesis, tryptophan => glucobrassicin	0.167	0.167	0.000
+M00373	Ethylmalonyl pathway	0.111	0.111	0.000
+M00374	Dicarboxylate-hydroxybutyrate cycle	0.154	0.154	0.000
+M00375	Hydroxypropionate-hydroxybutylate cycle	0.071	0.071	0.000
+M00376	3-Hydroxypropionate bi-cycle	0.111	0.111	0.000
+M00377	Reductive acetyl-CoA pathway (Wood-Ljungdahl pathway)	0.000	0.000	0.000
+M00415	Fatty acid elongation in endoplasmic reticulum	1.000	1.000	0.000
+M00432	Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate	1.000	1.000	0.000
+M00433	Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate	1.000	1.000	0.000
+M00525	Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine	0.222	0.333	0.111
+M00526	Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine	0.333	0.500	0.167
+M00527	Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine	0.286	0.429	0.143
+M00531	Assimilatory nitrate reduction, nitrate => ammonia	1.000	1.000	0.000
+M00532	Photorespiration	0.556	0.667	0.111
+M00535	Isoleucine biosynthesis, pyruvate => 2-oxobutanoate	0.333	0.333	0.000
+M00546	Purine degradation, xanthine => urea	0.800	0.800	0.000
+M00549	UDP-Glc biosynthesis, Glc => UDP-Glc	1.000	1.000	0.000
+M00552	Galactonate degradation, De Ley-Doudoroff pathway, galactonate => glycerate-3P	0.600	0.600	0.000
+M00554	UDP-Gal biosynthesis, Gal => UDP-Gal	1.000	1.000	0.000
+M00555	Betaine biosynthesis, choline => betaine	1.000	1.000	0.000
+M00565	Trehalose biosynthesis, D-glucose-1P => trehalose	0.167	0.167	0.000
+M00568	Catechol ortho-cleavage, catechol => 3-oxoadipate	0.250	0.250	0.000
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	1.000	1.000	0.000
+M00572	Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP	0.333	0.333	0.000
+M00573	Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin	0.400	0.400	0.000
+M00577	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin	0.600	0.600	0.000
+M00579	Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate	0.500	0.500	0.000
+M00580	Pentose phosphate pathway, archaea, fructose-6P => ribose-5P	0.500	0.500	0.000
+M00596	Dissimilatory sulfate reduction, sulfate => H2S	0.250	0.250	0.000
+M00609	Cysteine biosynthesis, methionine => cysteine	0.167	0.167	0.000
+M00615	Nitrate assimilation	0.500	0.500	0.000
+M00621	Glycine cleavage system	1.000	1.000	0.000
+M00630	Galacturonate degradation, fungi, galacturonate => glycerol	1.000	1.000	0.000
+M00632	Galactose degradation, Leloir pathway, galactose => alpha-D-glucose-1P	1.000	1.000	0.000
+M00661	Paspaline biosynthesis, geranylgeranyl-PP + indoleglycerol phosphate => paspaline	0.667	0.667	0.000
+M00740	Methylaspartate cycle	0.273	0.273	0.000
+M00761	Und-P-alpha-L-Ara4N biosynthesis, UDP-Glc => UDP-L-Ara4FN => Und-P-alpha-L-Ara4N	0.200	0.200	0.000
+M00786	Fumitremorgin alkaloid biosynthesis, tryptophan + proline => fumitremorgin C/A	0.889	0.889	0.000
+M00793	dTDP-L-Rha biosynthesis, Glc-1P => dTDP-L-Rha	0.000	0.000	0.000
+M00840	Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF	0.333	0.333	0.000
+M00841	Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF	0.400	0.400	0.000
+M00842	Tetrahydrobiopterin biosynthesis, GTP => BH4	0.333	0.333	0.000
+M00843	L-threo-Tetrahydrobiopterin biosynthesis, GTP => L-threo-BH4	0.333	0.333	0.000
+M00844	Arginine biosynthesis, ornithine => arginine	1.000	1.000	0.000
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	0.429	0.429	0.000
+M00846	Siroheme biosynthesis, glutamyl-tRNA => siroheme	0.667	0.667	0.000
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	0.667	0.667	0.000
+M00854	Glycogen biosynthesis, glucose-1P => glycogen/starch	1.000	1.000	0.000
+M00855	Glycogen degradation, glycogen => glucose-6P	1.000	1.000	0.000
+M00861	beta-Oxidation, peroxisome, VLCFA	0.667	0.667	0.000
+M00862	beta-Oxidation, peroxisome, tri/dihydroxycholestanoyl-CoA => choloyl/chenodeoxycholoyl-CoA	0.333	0.333	0.000
+M00868	Heme biosynthesis, animals and fungi, glycine => heme	1.000	1.000	0.000
+M00872	O-glycan biosynthesis, mannose type (core M3)	0.250	0.250	0.000
+M00873	Fatty acid biosynthesis in mitochondria, animals	0.667	0.667	0.000
+M00874	Fatty acid biosynthesis in mitochondria, fungi	0.833	0.833	0.000
+M00878	Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA	0.143	0.143	0.000
+M00880	Molybdenum cofactor biosynthesis, GTP => molybdenum cofactor	1.000	1.000	0.000
+M00881	Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H	1.000	1.000	0.000
+M00882	Lipoic acid biosynthesis, eukaryotes, octanoyl-ACP => dihydrolipoyl-H	0.500	0.500	0.000
+M00883	Lipoic acid biosynthesis, animals and bacteria, octanoyl-ACP => dihydrolipoyl-H => dihydrolipoyl-E2	0.333	0.333	0.000
+M00884	Lipoic acid biosynthesis, octanoyl-CoA => dihydrolipoyl-E2	0.500	0.500	0.000
+M00885	Meromycolic acid biosynthesis, initiation and elongation FAS II (KasA)	0.000	0.000	0.000
+M00886	Meromycolic acid biosynthesis, initiation and elongation FAS II (KasA and KasB)	0.000	0.000	0.000
+M00892	UDP-GlcNAc biosynthesis, eukaryotes, Fru-6P => UDP-GlcNAc	1.000	1.000	0.000
+M00897	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP	1.000	1.000	0.000
+M00898	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP	1.000	1.000	0.000
+M00909	UDP-GlcNAc biosynthesis, prokaryotes, Fru-6P => UDP-GlcNAc	0.333	0.333	0.000
+M00910	Phenylalanine biosynthesis, chorismate => arogenate => phenylalanine	0.333	0.333	0.000
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	1.000	1.000	0.000
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	0.750	0.875	0.125
+M00913	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate	1.000	1.000	0.000
+M00914	Coenzyme A biosynthesis, archaea, 2-oxoisovalerate => 4-phosphopantoate => CoA	0.429	0.429	0.000
+M00916	Pyridoxal phosphate biosynthesis, R5P + glyceraldehyde-3P + glutamine => pyridoxal-P	1.000	1.000	0.000
+M00917	Phytosterol biosynthesis, squalene 2,3-epoxide => campesterol/sitosterol	0.444	0.444	0.000
+M00924	Cobalamin biosynthesis, anaerobic, uroporphyrinogen III => sirohydrochlorin => cobyrinate a,c-diamide	0.000	0.000	0.000
+M00926	Heme biosynthesis, bacteria, glutamyl-tRNA => coproporphyrin III => heme	0.667	0.667	0.000
+M00929	Gibberellin A1 biosynthesis, GGPP => GA1	0.000	0.200	0.200
+M00936	Melatonin biosynthesis, plants, tryptophan => serotonin => melatonin	0.250	0.250	0.000
+M00937	Aflatoxin biosynthesis, malonyl-CoA => aflatoxin B1	0.286	0.286	0.000
+M00938	Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP	1.000	1.000	0.000
+M00939	Pyrimidine degradation, uracil => 3-hydroxypropanoate	0.200	0.200	0.000
+M00950	Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin	0.500	0.500	0.000
+M00953	Mugineic acid biosynthesis, methionine => 3-epihydroxymugineic acid	0.200	0.200	0.000
+M00956	Lysine degradation, bacteria, L-lysine => succinate	0.143	0.143	0.000
+M00957	Lysine degradation, bacteria, L-lysine => glutarate => succinate/acetyl-CoA	0.200	0.200	0.000
+M00958	Adenine ribonucleotide degradation, AMP => Urate	1.000	1.000	0.000
+M00959	Guanine ribonucleotide degradation, GMP => Urate	1.000	1.000	0.000
+M00961	Betacyanin biosynthesis, L-tyrosine => amaranthin	0.500	0.500	0.000
+M00963	Chanoclavine aldehyde biosynthesis, tryptophan => chanoclavine-I aldehyde	0.333	1.000	0.667
+M00964	Fumigaclavine biosynthesis, chanoclavine-I aldehyde => fumigaclavine C	0.500	1.000	0.500
+M00969	Fumagillin biosynthesis, farnesyl-PP => fumagillin	0.200	0.200	0.000
+M00970	Proline degradation, proline => glutamate	1.000	1.000	0.000
+M00972	Proline metabolism	1.000	1.000	0.000
+M00974	Betaine metabolism, animals, betaine => glycine	0.333	0.333	0.000
+M00975	Betaine degradation, bacteria, betaine => pyruvate	0.500	0.500	0.000
+M00976	C19-Steroid hormone biosynthesis, pregnenolone => testosterone => dihydrotestosterone	0.250	0.250	0.000
+M00977	C19-Steroid hormone biosynthesis (androgen backdoor pathway), pregnenolone => androsterone => dihydrotestosterone	0.200	0.200	0.000
+M00978	Ornithine-ammonia cycle	0.833	0.833	0.000
+M00981	Geissoschizine biosynthesis, tryptophan => geissoschizine	0.250	0.250	0.000
+M00982	Methylcitrate cycle	0.429	0.429	0.000
+M00983	GPI-anchor remodeling	0.250	0.250	0.000
+M00988	PreQ1 biosynthesis, GTP => 7-Aminomethyl-7-deazaguanine	0.200	0.200	0.000
+M00989	Ubiquinone biosynthesis, O2-independent, prokaryotes, chorismate (+ polyprenyl-PP) => ubiquinol	0.167	0.167	0.000
+M00991	Dimethylsulfoniopropionate (DMSP) degradation, cleavage pathway, DMSP => acetyl-CoA	0.333	0.333	0.000
+M00992	Dimethylsulfoniopropionate (DMSP) degradation, cleavage pathway, DMSP => acrylate => acetyl-CoA	0.200	0.200	0.000
+M00994	UDP-GlcA biosynthesis, myo-inositol => GlcA => UDP-GlcA	0.333	0.333	0.000
+M00995	UDP-MurNAc biosynthesis, Fru-6P => UDP-MurNAc	0.200	0.400	0.200
+M00997	UDP-Xyl/L-Ara biosynthesis, UDP-Glc => UDP-Xyl => UDP-L-Ala	0.333	0.333	0.000
+M00999	UDP-GlcA/GalA biosynthesis, UDP-Glc => UDP-GlcA => UDP-GalA	0.500	0.500	0.000
+M01000	GDP-Man biosynthesis, Fru-6P => GDP-Man	1.000	1.000	0.000
+M01002	UDP-GalNAc biosynthesis, Fru-6P => UDP-GalNAc	0.250	0.250	0.000
+M01003	UDP-GlcNAc biosynthesis, GlcNAc => UDP-GlcNAc	0.667	0.667	0.000
+M01004	UDP-Galf biosynthesis, UDP-Glc => UDP-Galf	0.500	0.500	0.000
+M01006	GDP-D-Rha4N biosynthesis, Fru-6P => GDP-D-Rha4N	0.600	0.800	0.200
+M01015	GDP-Man biosynthesis, Man => GDP-Man	1.000	1.000	0.000
+M01016	GDP-L-Fuc biosynthesis, GDP-Man => GDP-L-Fuc	0.000	0.500	0.500
+M01017	GDP-L-Col biosynthesis, GDP-Man => GDP-L-Col	0.000	0.333	0.333
+M01018	GDP-D-Rha biosynthesis, GDP-Man => GDP-D-Rha	0.000	0.500	0.500
+M01019	GDP-6-deoxy-Tal biosynthesis, GDP-Man => GDP-6-deoxy-Tal	0.000	0.500	0.500
+M01020	GDP-D-Rha4NAc biosynthesis, GDP-Man => GDP-D-Rha4N => GDP-D-Rha4NAc	0.000	0.333	0.333
+M01025	dTDP-D-Fuc4NAc biosynthesis, Glc-1P => dTDP-D-Fuc4NAc	0.000	0.250	0.250
+M01034	GDP-D-Rha4NFormyl biosynthesis, GDP-Man => GDP-D-Rha4N => GDP-D-Rha4NFormyl	0.000	0.333	0.333
+M01042	Neurosporaxanthin biosynthesis, fungi, lycopene => neurosporaxanthin	0.500	0.500	0.000
+M01047	Juvenile hormone biosynthesis, insects, farnesyl-PP => juvenile hormone III	0.200	0.200	0.000
+M01061	Ergothioneine biosynthesis, fungi, histidine => ergothioneine	1.000	1.000	0.000
+M01064	Glucosinolate biosynthesis, homomethionine => glucoiberverin / dihomomethionine => glucoerucin	0.167	0.167	0.000
+M01070	Ferricrocin biosynthesis, ornithine => ferricrocin	0.667	0.667	0.000
+M01071	Fusarinine C biosynthesis, ornithine => fusarinine C	1.000	1.000	0.000

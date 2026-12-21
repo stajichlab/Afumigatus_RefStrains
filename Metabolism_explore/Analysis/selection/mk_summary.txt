@@ -1,0 +1,4 @@
+pairs 4676; scored 4674; dropped 2 {'bad_codon': 1, 'short_alignment': 1}
+totals: Pn 20733 Ps 21757 Dn 102110 Ds 223625; pooled NI 2.087
+mean DoS -0.152; genes DoS>0: 1152, DoS<0: 3383
+FDR<0.05: 206 (DoS>0: 0, DoS<0: 206)
