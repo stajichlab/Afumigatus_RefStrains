@@ -1,0 +1,17 @@
+class_	contrast	features_tested	fdr_lt_0_05	separated	min_p
+KO_union	L3_vs_rest	839	0	1	0.00022893772893772894
+KO_union	subpop4_vs_rest	839	11	12	0.0005494505494505495
+KO_transferred_presence	L3_vs_rest	132	0	0	0.0027472527472527475
+KO_transferred_presence	subpop4_vs_rest	132	5	5	0.0005494505494505495
+Pfam_copies	L3_vs_rest	1495	11	11	0.00022893772893772894
+Pfam_copies	subpop4_vs_rest	1495	31	35	0.0005494505494505495
+GO_genes	L3_vs_rest	5729	0	3	0.00022893772893772894
+GO_genes	subpop4_vs_rest	5729	0	26	0.0005494505494505495
+KEGG_module_completeness	L3_vs_rest	17	1	0	0.0027472527472527475
+KEGG_module_completeness	subpop4_vs_rest	17	1	1	0.0005494505494505495
+SOG_copy_number	L3_vs_rest	2901	25	25	0.00022893772893772894
+SOG_copy_number	subpop4_vs_rest	2901	164	91	0.0005494505494505495
+BGC_families_SOG	L3_vs_rest	13	0	0	0.017857142857142856
+BGC_families_SOG	subpop4_vs_rest	13	0	0	0.007142857142857143
+BGC_GCF_bigscape0.5	L3_vs_rest	23	0	0	0.08333333333333333
+BGC_GCF_bigscape0.5	subpop4_vs_rest	23	0	0	0.25

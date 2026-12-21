@@ -1,0 +1,11 @@
+KO	gene	SOG	other_strains_with_member_in_SOG	swissprot	KO_from
+K01711	AFUB_092540-T1	none		GDP-mannose 4,6-dehydratase sdnI	eggNOG
+K02904	AFUB_009940-T1	SOG005852.OG0005697	15	Large ribosomal subunit protein uL29	KofamScan
+K03007	AFUB_089150-T1	none		DNA-directed RNA polymerases I, II, and III subunit RPABC5	both
+K03646	AFUB_089200-T1	SOG004496.OG0004342	15		KofamScan
+K09186	AFUB_082230-T1	SOG004907.OG0004752	15	DNA-directed RNA polymerase II subunit rpb7	eggNOG
+K12158	AFUB_024160-T1	none		Ubiquitin-like protein NEDD8	both
+K12968	AFUB_085979-T1	none		Inosine triphosphate pyrophosphatase	eggNOG
+K19197	AFUB_068680-T1	none		Inhibitor of growth protein 3	eggNOG
+K19382	AFUB_021330-T1	SOG001697.OG0001548	15	Mitochondrial import inner membrane translocase subunit tim17	eggNOG
+K19836	AFUB_098460-T1	SOG008639.OG0008484	15	Hypoxanthine-guanine phosphoribosyltransferase	eggNOG

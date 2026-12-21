@@ -1,0 +1,4 @@
+dataset	features	F_3lineages	p_3lineages	F_L3_vs_rest	p_L3_vs_rest
+SOG presence (all SOGs)	2780	2.476	0.0001	2.971	0.0003
+KO copy number (eggNOG+KofamScan)	839	2.208	0.0001	2.471	0.0011
+Pfam domain copies	1495	2.66	0.0037	3.579	0.0022

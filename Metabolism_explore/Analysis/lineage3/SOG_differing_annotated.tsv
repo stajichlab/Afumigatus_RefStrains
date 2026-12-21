@@ -1,0 +1,190 @@
+contrast	SOG	direction	mean_group	mean_rest	fdr	separated	pangenome_class	KO	swissprot	pfam	secreted_frac	copy_numbers	polarity	n_strains_lacking	n_lacking_confirmed_absent_in_genome
+L3	SOG000146.OG0000062	more in group	2.0	1.0	0.0266	True	core	K11654	Probable chromatin-remodeling complex ATPase chain	DEAD;Helicase_C;SNF2-rel_dom	0.0	1,1,1,1,1,1,1,1,2,2,2,2,1,1,1,2			
+L3	SOG009424.OG0009243	more in group	1.0	0.0	0.0266	True	shell		ABC multidrug transporter B	ABC_membrane;ABC_tran	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG009577.OG0009381	fewer in group	0.0	1.0	0.0266	True	shell	K08197	Siderophore iron transporter mirC	MFS_1	0.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+L3	SOG009578.OG0009382	fewer in group	0.0	1.0	0.0266	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+L3	SOG009579.OG0009383	fewer in group	0.0	1.0	0.0266	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+L3	SOG009611.OG0009412	fewer in group	0.0	1.0	0.0266	True	shell				0.27	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+L3	SOG009620.OG0009420	fewer in group	0.0	1.0	0.0266	True	shell		Small cysteine-rich protein 5	Glyco_hydro_cc	1.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+L3	SOG009621.OG0009421	fewer in group	0.0	1.0	0.0266	True	shell		Kremen protein 2	DUF1996;WSC	1.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+L3	SOG009622.OG0009422	fewer in group	0.0	1.0	0.0266	True	shell	K01210	Glucan 1,3-beta-glucosidase	Pect-lyase_RHGA_epim	1.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+L3	SOG009994.OG0009748	more in group	1.0	0.0	0.0266	True	shell		Cytochrome P450 monooxygenase olcB	p450	1.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG010462.OG0010204	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG010463.OG0010205	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+L3	SOG010464.OG0010206	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG010465.OG0010207	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+L3	SOG010467.OG0010209	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG010468.OG0010210	more in group	1.0	0.0	0.0266	True	shell			DUF2985	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	9.0
+L3	SOG010469.OG0010211	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	11.0
+L3	SOG010470.OG0010212	more in group	1.0	0.0	0.0266	True	shell		Cutinase	Cutinase	1.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	11.0
+L3	SOG010471.OG0010213	more in group	1.0	0.0	0.0266	True	shell				0.8	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+L3	SOG010472.OG0010214	more in group	1.0	0.0	0.0266	True	shell		Notoamide biosynthesis transcriptional activator notL'	Fungal_trans	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG010474.OG0010216	more in group	1.0	0.0	0.0266	True	shell	K01068,K11992	Peroxisomal acyl-coenzyme A thioester hydrolase 1	4HBT_3	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG010475.OG0010217	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+L3	SOG010476.OG0010218	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+L3	SOG010477.OG0010219	more in group	1.0	0.0	0.0266	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+L3	SOG010478.OG0010220	more in group	1.0	0.0	0.0266	True	shell	K00059	NADPH-dependent aldehyde reductase 2, chloroplastic	adh_short_C2	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG004839.OG0004684	more in group	1.5	0.0	0.0175	True	shell			DUF3723	0.0	0,0,0,0,0,0,0,0,2,1,0,2,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG009666.OG0009458	more in group	1.5	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,2,1,0,2,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	6.0
+subpop4	SOG009049.OG0008884	fewer in group	0.0	1.17	0.0175	True	shell		Nonribosomal peptide synthetase 6	AMP-binding;Condensation;PP-binding	0.07	1,1,1,1,1,1,1,2,0,0,2,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	4.0
+subpop4	SOG009374.OG0009199	fewer in group	0.0	1.08	0.0175	True	shell		Lovastatin nonaketide synthase, polyketide synthase component		0.08	1,1,1,1,1,1,1,2,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	4.0
+subpop4	SOG009376.OG0009201	fewer in group	0.0	1.08	0.0175	True	shell				0.08	1,1,1,1,1,1,1,1,0,0,2,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	3.0
+subpop4	SOG000108.OG0000034	fewer in group	0.0	1.0	0.0175	True	shell			DUF3435	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	1.0
+subpop4	SOG000190.OG0000086	fewer in group	0.0	1.0	0.0175	True	shell	K08282	Serine/threonine protein kinase AFUB_078980	Pkinase	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	3.0
+subpop4	SOG000198.OG0000091	more in group	1.0	0.0	0.0175	True	shell	K05658	ABC multidrug transporter atrC	ABC_membrane;ABC_tran	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG000201.OG0000093	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG000233.OG0000118	fewer in group	0.0	1.0	0.0175	True	shell	K08254	Mutanase Pc12g07500	Glyco_hydro_71;LysM11_ab	1.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG000324.OG0000190	fewer in group	0.0	1.0	0.0175	True	shell			DUF4246	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009309.OG0009136	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	5.0
+subpop4	SOG009337.OG0009164	fewer in group	0.0	1.0	0.0175	True	shell		MFS-type transporter penM	MFS_1;Sugar_tr	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009430.OG0009248	fewer in group	0.0	1.0	0.0175	True	shell	K01176	4-alpha-glucanotransferase agtA	A_amylase_dom_C;Alpha-amylase	1.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009431.OG0009249	fewer in group	0.0	1.0	0.0175	True	shell		Lactobacillus up-regulated protein		1.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	0.0
+subpop4	SOG009434.OG0009252	fewer in group	0.0	1.0	0.0175	True	shell		Efflux pump vrtL	MFS_1	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009445.OG0009258	fewer in group	0.0	1.0	0.0175	True	shell			DUF6891	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009446.OG0009259	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009447.OG0009260	fewer in group	0.0	1.0	0.0175	True	shell		Short chain dehydrogenase/reductase dmxR8	KR;adh_short;adh_short_C2	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009449.OG0009262	fewer in group	0.0	1.0	0.0175	True	shell		Phomopsin biosynthesis cluster protein C'	Cupin_2	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009453.OG0009266	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009454.OG0009267	fewer in group	0.0	1.0	0.0175	True	shell		2-oxoglutarate-dependent dioxygenase FG08081	2OG-FeII_Oxy	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	4.0
+subpop4	SOG009455.OG0009268	fewer in group	0.0	1.0	0.0175	True	shell	K01495	GTP cyclohydrolase 1	GTP_cyclohydroI	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009464.OG0009277	fewer in group	0.0	1.0	0.0175	True	shell			KR;adh_short;adh_short_C2	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009465.OG0009278	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009472.OG0009285	fewer in group	0.0	1.0	0.0175	True	shell	K14189	Uncharacterized oxidoreductase DltE	KR;adh_short;adh_short_C2	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009482.OG0009295	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	0.0
+subpop4	SOG009494.OG0009307	fewer in group	0.0	1.0	0.0175	True	shell		Putative aldehyde dehydrogenase FUS7	Aldedh	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009495.OG0009308	fewer in group	0.0	1.0	0.0175	True	shell				0.25	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	0.0
+subpop4	SOG009499.OG0009312	fewer in group	0.0	1.0	0.0175	True	shell				1.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	4.0
+subpop4	SOG009502.OG0009315	fewer in group	0.0	1.0	0.0175	True	shell	K05275	Aldo-keto reductase FVEG_12638	Aldo_ket_red	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	0.0
+subpop4	SOG009520.OG0009333	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	0.0
+subpop4	SOG009524.OG0009337	fewer in group	0.0	1.0	0.0175	True	shell		Failed axon connections homolog	GST_C_6;GST_N_4	0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	4.0	4.0
+subpop4	SOG009525.OG0009338	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	4.0
+subpop4	SOG009527.OG0009340	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	0.0
+subpop4	SOG009572.OG0009376	fewer in group	0.0	1.0	0.0175	True	shell				0.0	1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	4.0	4.0
+subpop4	SOG009661.OG0009454	more in group	1.0	0.0	0.0175	True	shell		Subtelomeric hrmA-associated cluster protein AFUA_5G14865	Myb_DNA-bind_6	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG009777.OG0009552	more in group	1.0	0.0	0.0175	True	shell		CBL-interacting serine/threonine-protein kinase 5	PK_Tyr_Ser-Thr;Pkinase	1.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	4.0
+subpop4	SOG009785.OG0009559	more in group	1.0	0.0	0.0175	True	shell	K08832	Negative regulator of the PHO system	Pkinase	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG009879.OG0009643	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	5.0
+subpop4	SOG009940.OG0009698	more in group	1.0	0.0	0.0175	True	shell		Subtelomeric hrmA-associated cluster protein AFUB_078990	APH	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG009991.OG0009746	more in group	1.0	0.0	0.0175	True	shell		Testis-specific serine/threonine-protein kinase 1	PK_Tyr_Ser-Thr;Pkinase	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	9.0
+subpop4	SOG010040.OG0009791	more in group	1.0	0.0	0.0175	True	shell		Subtelomeric hrmA-associated cluster protein AFUB_078990	APH	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	5.0
+subpop4	SOG010213.OG0009957	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	6.0
+subpop4	SOG010293.OG0010036	more in group	1.0	0.0	0.0175	True	shell			HrmA	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	10.0
+subpop4	SOG010444.OG0010185	more in group	1.0	0.0	0.0175	True	shell	K12249	Trichodiene synthase	TRI5	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010457.OG0010199	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	11.0
+subpop4	SOG010466.OG0010208	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010473.OG0010215	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010648.OG0010391	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010649.OG0010392	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010650.OG0010393	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010651.OG0010394	more in group	1.0	0.0	0.0175	True	shell			DUF4246;DUF4246_N	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010652.OG0010395	more in group	1.0	0.0	0.0175	True	shell				1.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010653.OG0010396	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010654.OG0010397	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010655.OG0010398	more in group	1.0	0.0	0.0175	True	shell	K05275	Aldo-keto reductase FPSE_08125	Aldo_ket_red	0.25	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010656.OG0010399	more in group	1.0	0.0	0.0175	True	shell	K05275	Aldo-keto reductase FVEG_12638	Aldo_ket_red	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010657.OG0010400	more in group	1.0	0.0	0.0175	True	shell			GRHL1_C	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010658.OG0010401	more in group	1.0	0.0	0.0175	True	shell	K00102	D-lactate dehydrogenase, mitochondrial	FAD-oxidase_C	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010659.OG0010402	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010661.OG0010404	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	8.0
+subpop4	SOG010662.OG0010405	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010665.OG0010408	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010666.OG0010409	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010668.OG0010411	more in group	1.0	0.0	0.0175	True	shell				0.5	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010669.OG0010412	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010670.OG0010413	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	12.0
+subpop4	SOG010671.OG0010414	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010672.OG0010415	more in group	1.0	0.0	0.0175	True	shell	K10295	Serine/threonine protein kinase AFUB_078980		0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010673.OG0010416	more in group	1.0	0.0	0.0175	True	shell				0.25	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010674.OG0010417	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010675.OG0010418	more in group	1.0	0.0	0.0175	True	shell		Subtelomeric hrmA-associated cluster protein AFUB_079030	AFUB_07903_YDR124W_hel	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	12.0
+subpop4	SOG010676.OG0010419	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	11.0
+subpop4	SOG010677.OG0010420	more in group	1.0	0.0	0.0175	True	shell		Short chain dehydrogenase/reductase nsrO		0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010678.OG0010421	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010679.OG0010422	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010680.OG0010423	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010681.OG0010424	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010682.OG0010425	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010684.OG0010427	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010685.OG0010428	more in group	1.0	0.0	0.0175	True	shell	K02805	dTDP-4-amino-4,6-dideoxygalactose transaminase		0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010686.OG0010429	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010687.OG0010430	more in group	1.0	0.0	0.0175	True	shell	K08269,K17539	Cyclin-dependent kinase 4	Pkinase	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010688.OG0010431	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	12.0
+subpop4	SOG010689.OG0010432	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010690.OG0010433	more in group	1.0	0.0	0.0175	True	shell	K20498	D-serine dehydratase	D-ser_dehydrat	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	12.0	0.0
+subpop4	SOG010692.OG0010435	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010694.OG0010437	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010695.OG0010438	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	0.0
+subpop4	SOG010696.OG0010439	more in group	1.0	0.0	0.0175	True	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	12.0	9.0
+subpop4	SOG009958.OG0009716	more in group	1.5	0.08	0.0486	False	shell		VAO-type flavoprotein oxidase VAO615	BBE;FAD_binding_4	0.57	0,0,0,0,0,0,0,0,2,2,0,1,0,0,1,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG000130.OG0000048	more in group	1.25	0.08	0.0486	False	shell	K01288	Carboxypeptidase S1 homolog A	Peptidase_S10	1.0	0,0,0,0,0,0,0,0,1,1,0,2,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000146.OG0000062	more in group	2.0	1.08	0.0486	False	core	K11654	Probable chromatin-remodeling complex ATPase chain	DEAD;Helicase_C;SNF2-rel_dom	0.0	1,1,1,1,1,1,1,1,2,2,2,2,1,1,1,2			
+subpop4	SOG000163.OG0000070	more in group	1.0	0.08	0.0486	False	shell		Cutinase transcription factor 1 beta	Fungal_trans	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000165.OG0000071	more in group	1.0	0.08	0.0486	False	shell		UNC93-like protein C922.05c	MFS_1;UNC-93	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000167.OG0000072	more in group	1.0	0.08	0.0486	False	shell	K01443	N-acetylglucosamine-6-phosphate deacetylase	Amidohydro_1;Amidohydro_3	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000169.OG0000073	more in group	1.0	0.08	0.0486	False	shell		Choline oxidase	GMC_oxred_C;GMC_oxred_N	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000171.OG0000074	more in group	1.0	0.08	0.0486	False	shell	K00130	Betaine aldehyde dehydrogenase	Aldedh	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000173.OG0000075	more in group	1.0	0.08	0.0486	False	shell	K02564	Glucosamine-6-phosphate deaminase	Glucosamine_iso	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000178.OG0000079	more in group	1.0	0.08	0.0486	False	shell	K09699	Lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex, mitochondrial	2-oxoacid_dh;Biotin_lipoyl;E3_binding	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG000225.OG0000112	fewer in group	0.0	0.92	0.0486	False	shell			DUF3435	0.64	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+subpop4	SOG009388.OG0009213	fewer in group	0.0	0.92	0.0486	False	shell				1.0	1,1,1,1,1,1,1,1,0,0,1,0,1,0,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009424.OG0009243	more in group	1.0	0.08	0.0486	False	shell		ABC multidrug transporter B	ABC_membrane;ABC_tran	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG009507.OG0009320	fewer in group	0.0	0.92	0.0486	False	shell			NAD_binding_10;NmrA	0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009555.OG0009363	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+subpop4	SOG009573.OG0009377	fewer in group	0.0	0.92	0.0486	False	shell		O-methyltransferase aoiO	Methyltransf_2	0.0	1,1,1,1,1,1,1,0,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009577.OG0009381	fewer in group	0.0	0.92	0.0486	False	shell	K08197	Siderophore iron transporter mirC	MFS_1	0.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+subpop4	SOG009578.OG0009382	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+subpop4	SOG009579.OG0009383	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+subpop4	SOG009590.OG0009393	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,1,1,0,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009595.OG0009398	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+subpop4	SOG009611.OG0009412	fewer in group	0.0	0.92	0.0486	False	shell				0.27	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009613.OG0009414	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,1,1,1,1,1,0,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009619.OG0009419	fewer in group	0.0	0.92	0.0486	False	shell				0.91	1,1,1,1,1,1,1,1,0,0,1,0,1,0,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+subpop4	SOG009620.OG0009420	fewer in group	0.0	0.92	0.0486	False	shell		Small cysteine-rich protein 5	Glyco_hydro_cc	1.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	5.0
+subpop4	SOG009621.OG0009421	fewer in group	0.0	0.92	0.0486	False	shell		Kremen protein 2	DUF1996;WSC	1.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+subpop4	SOG009622.OG0009422	fewer in group	0.0	0.92	0.0486	False	shell	K01210	Glucan 1,3-beta-glucosidase	Pect-lyase_RHGA_epim	1.0	1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+subpop4	SOG009627.OG0009427	fewer in group	0.0	0.92	0.0486	False	shell				1.0	1,1,1,1,1,1,1,0,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+subpop4	SOG009649.OG0009443	fewer in group	0.0	0.92	0.0486	False	shell				0.0	0,1,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009673.OG0009464	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	0.0
+subpop4	SOG009674.OG0009465	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,0,1,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009675.OG0009466	fewer in group	0.0	0.92	0.0486	False	shell			DIOX_N	0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009679.OG0009470	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009696.OG0009481	fewer in group	0.0	0.92	0.0486	False	shell		Protease B inhibitor 2		0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009721.OG0009503	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009723.OG0009505	fewer in group	0.0	0.92	0.0486	False	shell		FAD-dependent monooxygenase FUP4		0.09	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009725.OG0009507	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009729.OG0009511	fewer in group	0.0	0.92	0.0486	False	shell		Probable chitinase LysM11	LysM11_C	1.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	ancestral_present_in_outgroup_loss	5.0	4.0
+subpop4	SOG009733.OG0009515	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	0.0
+subpop4	SOG009734.OG0009516	fewer in group	0.0	0.92	0.0486	False	shell				0.0	1,1,0,1,1,1,1,1,0,0,1,0,1,1,1,0	no_outgroup_homolog_gain_or_outgroup_loss	5.0	4.0
+subpop4	SOG009994.OG0009748	more in group	1.0	0.08	0.0486	False	shell		Cytochrome P450 monooxygenase olcB	p450	1.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010251.OG0009994	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,1,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010303.OG0010045	more in group	1.0	0.08	0.0486	False	shell			Epimerase;NAD_binding_10;Shikimate_DH	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	7.0
+subpop4	SOG010304.OG0010046	more in group	1.0	0.08	0.0486	False	shell		Transcription factor BOA15	Fungal_trans;Zn_clus	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,1	ancestral_present_in_outgroup_loss	11.0	11.0
+subpop4	SOG010305.OG0010047	more in group	1.0	0.08	0.0486	False	shell		Short-chain dehydrogenase/reductase prx1	Epimerase;adh_short;adh_short_C2	0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010306.OG0010048	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	11.0
+subpop4	SOG010335.OG0010077	more in group	1.0	0.08	0.0486	False	shell				0.0	1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010337.OG0010079	more in group	1.0	0.08	0.0486	False	shell				0.0	1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010441.OG0010183	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,1,0,0,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010447.OG0010189	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010448.OG0010190	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010450.OG0010192	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010454.OG0010196	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010455.OG0010197	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	9.0
+subpop4	SOG010458.OG0010200	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010459.OG0010201	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010460.OG0010202	more in group	1.0	0.08	0.0486	False	shell	K05389			0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010461.OG0010203	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,1	ancestral_present_in_outgroup_loss	11.0	10.0
+subpop4	SOG010462.OG0010204	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010463.OG0010205	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010464.OG0010206	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010465.OG0010207	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010467.OG0010209	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010468.OG0010210	more in group	1.0	0.08	0.0486	False	shell			DUF2985	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	9.0
+subpop4	SOG010469.OG0010211	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	11.0
+subpop4	SOG010470.OG0010212	more in group	1.0	0.08	0.0486	False	shell		Cutinase	Cutinase	1.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	11.0
+subpop4	SOG010471.OG0010213	more in group	1.0	0.08	0.0486	False	shell				0.8	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010472.OG0010214	more in group	1.0	0.08	0.0486	False	shell		Notoamide biosynthesis transcriptional activator notL'	Fungal_trans	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010474.OG0010216	more in group	1.0	0.08	0.0486	False	shell	K01068,K11992	Peroxisomal acyl-coenzyme A thioester hydrolase 1	4HBT_3	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010475.OG0010217	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0
+subpop4	SOG010476.OG0010218	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010477.OG0010219	more in group	1.0	0.08	0.0486	False	shell				0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	no_outgroup_homolog_gain_or_outgroup_loss	11.0	0.0
+subpop4	SOG010478.OG0010220	more in group	1.0	0.08	0.0486	False	shell	K00059	NADPH-dependent aldehyde reductase 2, chloroplastic	adh_short_C2	0.0	0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1	ancestral_present_in_outgroup_loss	11.0	0.0

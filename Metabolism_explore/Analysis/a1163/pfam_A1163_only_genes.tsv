@@ -1,0 +1,8 @@
+feature	gene	SOG	other_strains_with_member_in_SOG	swissprot
+PF01020|Ribosomal_L40e	AFUB_004410-T1	none		Ubiquitin-ribosomal protein eL40A fusion protein / Ubiquitin / Large ribosomal subunit protein eL40A
+PF01194|RNA_pol_N	AFUB_089150-T1	none		DNA-directed RNA polymerases I, II, and III subunit RPABC5
+PF10306|FLILHELTA	AFUB_052000-T1	none		
+PF13905|Thioredoxin_8	AFUB_076350-T1	SOG007267.OG0007112	15	Thioredoxin Asp f 28
+PF15965|zf-TRAF_2	AFUB_031480-T1	SOG000824.OG0000675	15	TNF receptor-associated factor 5
+PF18107|HTH_ABP1_N	AFUB_077560-T1	none		CENP-B homolog protein 1
+PF26641|DUF8213	AFUB_017270-T1	none		

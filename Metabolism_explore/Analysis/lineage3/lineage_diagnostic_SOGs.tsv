@@ -1,0 +1,147 @@
+lineage	SOG	kind	n_in_lineage	swissprot	KO	pfam	pangenome_class
+1	SOG000092.OG0000026	present in all but one lineage strain, absent elsewhere	5	Serine/threonine protein kinase AFUB_078980	K08832	PK_Tyr_Ser-Thr;Pkinase	shell
+1	SOG000094.OG0000026	absent in all lineage strains, present in all others	0	Serine/threonine protein kinase AFUB_078980	K08832	PK_Tyr_Ser-Thr;Pkinase	shell
+1	SOG000145.OG0000061	present in all lineage strains, absent elsewhere	6	D-lactate dehydrogenase [cytochrome], mitochondrial	K00102	FAD-oxidase_C;FAD_binding_4	shell
+1	SOG002954.OG0002801	present in all but one lineage strain, absent elsewhere	5				shell
+1	SOG002955.OG0002801	absent in all lineage strains, present in all others	0				shell
+1	SOG008774.OG0008615	present in all but one lineage strain, absent elsewhere	5			DUF3435	shell
+1	SOG009878.OG0009643	present in all but one lineage strain, absent elsewhere	5				shell
+1	SOG009893.OG0009657	present in all but one lineage strain, absent elsewhere	5	Isoindolinone tripeptide biosynthesis cluster protein B		DUF7025	shell
+1	SOG010196.OG0009942	present in all lineage strains, absent elsewhere	6	Uncharacterized protein YDL144C	K00077	ApbA;ApbA_C	shell
+1	SOG010197.OG0009943	present in all lineage strains, absent elsewhere	6	Oxidase FUB9	K11517	FMN_dh;Glu_synthase	shell
+1	SOG010198.OG0009944	present in all lineage strains, absent elsewhere	6	Meiotically up-regulated gene 14 protein		Aldolase_II	shell
+1	SOG010199.OG0009945	present in all lineage strains, absent elsewhere	6	Arginine metabolism regulation protein II	K09246	Fungal_trans_2;Zn_clus	shell
+1	SOG010200.OG0009946	present in all but one lineage strain, absent elsewhere	5	Probable mitochondrial chaperone BCS1-B	K08900	AAA;AAA_lid_BCS1;BCS1_N	shell
+1	SOG010323.OG0010065	present in all but one lineage strain, absent elsewhere	5		K15502,K15503,K21440	Ank;Ank_2;Ank_3;Ank_4	shell
+1	SOG010324.OG0010066	present in all but one lineage strain, absent elsewhere	5				shell
+1	SOG010336.OG0010078	present in all but one lineage strain, absent elsewhere	5	Hydroxynaphthalene reductase arp2	K00059	KR;adh_short;adh_short_C2	shell
+1	SOG010341.OG0010083	present in all but one lineage strain, absent elsewhere	5			Epimerase	shell
+1	SOG010342.OG0010084	present in all but one lineage strain, absent elsewhere	5	Protein HOL1			shell
+2	SOG000030.OG0000003	present in all but one lineage strain, absent elsewhere	4	MFS-type transporter clz9		DDE_1;HTH_Tnp_Tc5	shell
+2	SOG000160.OG0000069	present in all but one lineage strain, absent elsewhere	4	Meiotic driver SPOK2			shell
+2	SOG000191.OG0000086	present in all lineage strains, absent elsewhere	5	Serine/threonine protein kinase AFUB_078980	K08282		shell
+2	SOG000304.OG0000176	present in all but one lineage strain, absent elsewhere	4	Nucleotide-binding leucine-rich repeat (NLR)-like protein	K06867	Ank;Ank_2;Ank_3;Ank_4;Ank_5;NPHP3_N;PNP_UDP_1	shell
+2	SOG008863.OG0008699	present in all but one lineage strain, absent elsewhere	4			HSF_DNA-bind	shell
+2	SOG009148.OG0008981	present in all but one lineage strain, absent elsewhere	4				shell
+2	SOG009441.OG0009256	present in all lineage strains, absent elsewhere	5			DUF3435	shell
+2	SOG009648.OG0009442	present in all but one lineage strain, absent elsewhere	4		K01673	DUF3435	shell
+2	SOG010039.OG0009791	present in all but one lineage strain, absent elsewhere	4	Subtelomeric hrmA-associated cluster protein AFUB_078990		APH	shell
+2	SOG010224.OG0009967	present in all but one lineage strain, absent elsewhere	4	Transposon Ty3-G Gag-Pol polyprotein / Capsid protein / Spacer peptide p3 / Nucleocapsid protein p11 / Ty3 protease / Spacer peptide J / Reverse transcriptase/ribonuclease H / Integrase p61 / Integrase p58	K07497	Integrase_H2C2;RT_RNaseH;RT_RNaseH_2;RVT_1;rve	shell
+2	SOG010275.OG0010019	present in all but one lineage strain, absent elsewhere	4				shell
+2	SOG010281.OG0010025	present in all lineage strains, absent elsewhere	5				shell
+2	SOG010394.OG0010136	present in all lineage strains, absent elsewhere	5				shell
+2	SOG010409.OG0010151	present in all lineage strains, absent elsewhere	5				shell
+2	SOG010410.OG0010152	present in all lineage strains, absent elsewhere	5	Membrane-tethered DNA-binding transcription factor ntu2		Fungal_trans;Zn_clus	shell
+2	SOG010411.OG0010153	present in all lineage strains, absent elsewhere	5				shell
+2	SOG010412.OG0010154	present in all lineage strains, absent elsewhere	5				shell
+2	SOG010419.OG0010161	present in all but one lineage strain, absent elsewhere	4	Fumigermin synthase		Acyl_transf_1;CurL-like_PKS_C;KAsynt_C_assoc;KR;Ketoacyl-synt_C;Methyltransf_11;Methyltransf_12;Methyltransf_23;Methyltransf_25;PKS_DH_N;PP-binding;PS-DH;RhiE-like_linker;ketoacyl-synt	shell
+2	SOG010420.OG0010162	present in all but one lineage strain, absent elsewhere	4	2-oxoglutarate-dependent dioxygenase AFUA_1G01000		2OG-FeII_Oxy	shell
+2	SOG010421.OG0010163	present in all but one lineage strain, absent elsewhere	4	Short-chain dehydrogenase/reductase AFUA_1G00990		KR;adh_short;adh_short_C2	shell
+2	SOG010422.OG0010164	present in all but one lineage strain, absent elsewhere	4	FAD-linked oxidoreductase AFUA_1G00980		BBE;FAD_binding_4	shell
+2	SOG010423.OG0010165	present in all but one lineage strain, absent elsewhere	4	MFS-type transporter AFUA_1G00970	K08900	MFS_1	shell
+2	SOG010581.OG0010323	present in all but one lineage strain, absent elsewhere	4				shell
+2	SOG010593.OG0010335	present in all but one lineage strain, absent elsewhere	4			Ank;Ank_3	shell
+2	SOG010594.OG0010336	present in all but one lineage strain, absent elsewhere	4				shell
+2	SOG010595.OG0010337	present in all but one lineage strain, absent elsewhere	4	Lactoylglutathione lyase	K01759	Glyoxalase	shell
+2	SOG010596.OG0010338	present in all but one lineage strain, absent elsewhere	4	Short chain dehydrogenase ausT		PRISE	shell
+2	SOG010600.OG0010342	present in all but one lineage strain, absent elsewhere	4				shell
+2	SOG010601.OG0010343	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG000198.OG0000091	present in all but one lineage strain, absent elsewhere	4	ABC multidrug transporter atrC	K05658	ABC_membrane;ABC_tran	shell
+3	SOG000201.OG0000093	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG000208.OG0000099	present in all but one lineage strain, absent elsewhere	4			Abhydrolase_3	shell
+3	SOG004839.OG0004684	present in all but one lineage strain, absent elsewhere	4			DUF3723	shell
+3	SOG009309.OG0009136	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG009424.OG0009243	present in all lineage strains, absent elsewhere	5	ABC multidrug transporter B		ABC_membrane;ABC_tran	shell
+3	SOG009577.OG0009381	absent in all lineage strains, present in all others	0	Siderophore iron transporter mirC	K08197	MFS_1	shell
+3	SOG009578.OG0009382	absent in all lineage strains, present in all others	0				shell
+3	SOG009579.OG0009383	absent in all lineage strains, present in all others	0				shell
+3	SOG009611.OG0009412	absent in all lineage strains, present in all others	0				shell
+3	SOG009620.OG0009420	absent in all lineage strains, present in all others	0	Small cysteine-rich protein 5		Glyco_hydro_cc	shell
+3	SOG009621.OG0009421	absent in all lineage strains, present in all others	0	Kremen protein 2		DUF1996;WSC	shell
+3	SOG009622.OG0009422	absent in all lineage strains, present in all others	0	Glucan 1,3-beta-glucosidase	K01210	Pect-lyase_RHGA_epim	shell
+3	SOG009661.OG0009454	present in all but one lineage strain, absent elsewhere	4	Subtelomeric hrmA-associated cluster protein AFUA_5G14865		Myb_DNA-bind_6	shell
+3	SOG009666.OG0009458	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG009777.OG0009552	present in all but one lineage strain, absent elsewhere	4	CBL-interacting serine/threonine-protein kinase 5		PK_Tyr_Ser-Thr;Pkinase	shell
+3	SOG009785.OG0009559	present in all but one lineage strain, absent elsewhere	4	Negative regulator of the PHO system	K08832	Pkinase	shell
+3	SOG009879.OG0009643	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG009940.OG0009698	present in all but one lineage strain, absent elsewhere	4	Subtelomeric hrmA-associated cluster protein AFUB_078990		APH	shell
+3	SOG009991.OG0009746	present in all but one lineage strain, absent elsewhere	4	Testis-specific serine/threonine-protein kinase 1		PK_Tyr_Ser-Thr;Pkinase	shell
+3	SOG009994.OG0009748	present in all lineage strains, absent elsewhere	5	Cytochrome P450 monooxygenase olcB		p450	shell
+3	SOG010040.OG0009791	present in all but one lineage strain, absent elsewhere	4	Subtelomeric hrmA-associated cluster protein AFUB_078990		APH	shell
+3	SOG010213.OG0009957	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010293.OG0010036	present in all but one lineage strain, absent elsewhere	4			HrmA	shell
+3	SOG010439.OG0010181	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010444.OG0010185	present in all but one lineage strain, absent elsewhere	4	Trichodiene synthase	K12249	TRI5	shell
+3	SOG010457.OG0010199	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010462.OG0010204	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010463.OG0010205	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010464.OG0010206	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010465.OG0010207	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010466.OG0010208	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010467.OG0010209	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010468.OG0010210	present in all lineage strains, absent elsewhere	5			DUF2985	shell
+3	SOG010469.OG0010211	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010470.OG0010212	present in all lineage strains, absent elsewhere	5	Cutinase		Cutinase	shell
+3	SOG010471.OG0010213	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010472.OG0010214	present in all lineage strains, absent elsewhere	5	Notoamide biosynthesis transcriptional activator notL'		Fungal_trans	shell
+3	SOG010473.OG0010215	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010474.OG0010216	present in all lineage strains, absent elsewhere	5	Peroxisomal acyl-coenzyme A thioester hydrolase 1	K01068,K11992	4HBT_3	shell
+3	SOG010475.OG0010217	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010476.OG0010218	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010477.OG0010219	present in all lineage strains, absent elsewhere	5				shell
+3	SOG010478.OG0010220	present in all lineage strains, absent elsewhere	5	NADPH-dependent aldehyde reductase 2, chloroplastic	K00059	adh_short_C2	shell
+3	SOG010648.OG0010391	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010649.OG0010392	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010650.OG0010393	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010651.OG0010394	present in all but one lineage strain, absent elsewhere	4			DUF4246;DUF4246_N	shell
+3	SOG010652.OG0010395	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010653.OG0010396	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010654.OG0010397	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010655.OG0010398	present in all but one lineage strain, absent elsewhere	4	Aldo-keto reductase FPSE_08125	K05275	Aldo_ket_red	shell
+3	SOG010656.OG0010399	present in all but one lineage strain, absent elsewhere	4	Aldo-keto reductase FVEG_12638	K05275	Aldo_ket_red	shell
+3	SOG010657.OG0010400	present in all but one lineage strain, absent elsewhere	4			GRHL1_C	shell
+3	SOG010658.OG0010401	present in all but one lineage strain, absent elsewhere	4	D-lactate dehydrogenase, mitochondrial	K00102	FAD-oxidase_C	shell
+3	SOG010659.OG0010402	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010661.OG0010404	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010662.OG0010405	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010663.OG0010406	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010664.OG0010407	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010665.OG0010408	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010666.OG0010409	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010668.OG0010411	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010669.OG0010412	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010670.OG0010413	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010671.OG0010414	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010672.OG0010415	present in all but one lineage strain, absent elsewhere	4	Serine/threonine protein kinase AFUB_078980	K10295		shell
+3	SOG010673.OG0010416	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010674.OG0010417	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010675.OG0010418	present in all but one lineage strain, absent elsewhere	4	Subtelomeric hrmA-associated cluster protein AFUB_079030		AFUB_07903_YDR124W_hel	shell
+3	SOG010676.OG0010419	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010677.OG0010420	present in all but one lineage strain, absent elsewhere	4	Short chain dehydrogenase/reductase nsrO			shell
+3	SOG010678.OG0010421	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010679.OG0010422	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010680.OG0010423	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010681.OG0010424	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010682.OG0010425	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010683.OG0010426	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010684.OG0010427	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010685.OG0010428	present in all but one lineage strain, absent elsewhere	4	dTDP-4-amino-4,6-dideoxygalactose transaminase	K02805		shell
+3	SOG010686.OG0010429	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010687.OG0010430	present in all but one lineage strain, absent elsewhere	4	Cyclin-dependent kinase 4	K08269,K17539	Pkinase	shell
+3	SOG010688.OG0010431	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010689.OG0010432	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010690.OG0010433	present in all but one lineage strain, absent elsewhere	4	D-serine dehydratase	K20498	D-ser_dehydrat	shell
+3	SOG010691.OG0010434	present in all but one lineage strain, absent elsewhere	4	Ankyrin repeat and FYVE domain-containing protein 1		Ank;Ank_2;Ank_4	shell
+3	SOG010692.OG0010435	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010694.OG0010437	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010695.OG0010438	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010696.OG0010439	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010697.OG0010440	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010698.OG0010441	present in all but one lineage strain, absent elsewhere	4	GPI mannosyltransferase 2	K07542	Mannosyl_trans2	shell
+3	SOG010699.OG0010442	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010700.OG0010443	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010701.OG0010444	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010702.OG0010445	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010703.OG0010446	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010704.OG0010447	present in all but one lineage strain, absent elsewhere	4				shell
+3	SOG010705.OG0010448	present in all but one lineage strain, absent elsewhere	4				shell
