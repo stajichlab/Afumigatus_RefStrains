@@ -1,0 +1,18 @@
+strain	lineage	draft_name	in_16_strain_set	ttc_0.1pct_sensitive	lineage3_ttc_subpopulation	source
+47_10	1	47-10	yes	no	no	draft Fig. 1A, 5C
+47_4	1	47-4	yes	no	no	draft Fig. 1A, 5C
+A1163	1	CEA10 (A1163 used here)	yes	no	no	draft Fig. 1A, 5C; A1163 replaces CEA10 in this project
+H237	1	H237	yes	no	no	draft Fig. 1A, 5C
+S02_30	1	08-19-02-30	yes	no	no	draft Fig. 1A, 5C
+TP9	1	AF100-9B	yes	yes	no	draft Fig. 1A, 5C; TP9 = AF100-9B (user)
+Af293	1	AF293	no (reference in OrthoFinder only)	yes	no	draft Fig. 1A, 5C
+ATCC_13073	2	ATCC13073	yes	no	no	draft Fig. 1A, 5C
+ATCC_42202	2	ATCC42202	yes	yes	no	draft Fig. 1A, 5C
+ATCC_46645	2	ATCC46645	yes	no	no	draft Fig. 1A, 5C
+B5233	2	B5233	yes	no	no	draft Fig. 1A, 5C
+D141	2	D141	yes	no	no	draft Fig. 1A, 5C
+W72310	3	W72310	yes	yes	yes	draft Fig. 1A, 5C, text
+eAF1023	3	eAF1023	yes	yes	yes	draft Fig. 1A, 5C, text
+eAF1090	3	eAF1090	yes	yes	yes	draft Fig. 1A, 5C, text
+eAF1560	3	eAF1560	yes	yes	yes	draft Fig. 1A, 5C, text
+eAF1436	3	eAF1436	yes	no	no	draft Fig. 1A, 5C, text; lineage 3 but not TTC sensitive and not closely related to the other four
