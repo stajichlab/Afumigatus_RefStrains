@@ -1,0 +1,17 @@
+KO	SOG	strain	lineage	protein	len	dk_best_ko	dk_prob	dk_thr	dk_call	dk_def	kofam_ko	eggnog_ko	eggnog_desc	sp_hit	sp_org	sp_pident	sp_scov	pfam
+K06422	SOG008165.OG0008010	47_10	1	V6Z79_008095-T1		K06422	0.8355	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	47_4	1	V6Z88_002752-T1		K06422	0.8355	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	A1163	1	AFUB_069450-T1		K06422	0.8355	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	H237	1	V6Z98_006738-T1		K06422	0.8355	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	S02_30	1	V6Z77_006287-T1		K06422	0.8355	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	TP9	1	V6000_007769-T1		K06422	0.8355	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	ATCC_13073	2	V6Z90_007725-T1		K06422	0.8748	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	ATCC_42202	2	V6Z92_007512-T1		K06422	0.8613	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	ATCC_46645	2	V6Z93_008525-T1		K06422	0.8613	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	B5233	2	V6Z94_007574-T1		K06422	0.8748	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	D141	2	V6Z96_005378-T1		K06422	0.8613	0.9436	0	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	W72310	3	HCH54_006482-T1		K06422	0.948	0.9436	1	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	eAF1023	3	ACX4JU_008678-T1		K06422	0.948	0.9436	1	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	eAF1090	3	ACX4JW_009981-T1		K06422	0.948	0.9436	1	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	eAF1436	3	ACX4JV_008513-T1		K06422	0.948	0.9436	1	small acid-soluble spore protein E		-	-					
+K06422	SOG008165.OG0008010	eAF1560	3	ACX4JX_008545-T1		K06422	0.948	0.9436	1	small acid-soluble spore protein E		-	-					

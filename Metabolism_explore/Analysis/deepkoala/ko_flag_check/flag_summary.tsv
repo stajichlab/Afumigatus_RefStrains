@@ -1,0 +1,5 @@
+KO	SOG	members	strains	called_L1	called_L2	called_L3	present_not_called_L3	present_not_called_other	prob_called_min	thr	prob_uncalled_L3_max	top_pfam	top_sp
+K06422	SOG008165.OG0008010	16	16	0	0	5	0	11	0.948	0.9436			
+K06910	SOG007818.OG0007663	16	16	6	5	0	5	0	0.995	0.9702	0.293	PBP	Carboxypeptidase Y inhibitor
+K07209	SOG001253.OG0001104	16	16	6	5	0	5	0	0.8026	0.7593	0.6488	PPR_2;PPR_3;PPR_3	Pentatricopeptide repeat-containing protein 2, mitochondrial
+K27387	SOG003686.OG0003532	16	16	6	5	0	5	0	0.955	0.9451	0.9381		

@@ -1,0 +1,17 @@
+KO	SOG	strain	lineage	protein	len	dk_best_ko	dk_prob	dk_thr	dk_call	dk_def	kofam_ko	eggnog_ko	eggnog_desc	sp_hit	sp_org	sp_pident	sp_scov	pfam
+K06910	SOG007818.OG0007663	47_10	1	V6Z79_007688-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	47_4	1	V6Z88_003253-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	A1163	1	AFUB_065220-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	H237	1	V6Z98_006325-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	S02_30	1	V6Z77_006702-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	TP9	1	V6000_008188-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	ATCC_13073	2	V6Z90_008139-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	ATCC_42202	2	V6Z92_007097-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	ATCC_46645	2	V6Z93_004865-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	B5233	2	V6Z94_007158-T1	179.0	K06910	0.995	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	D141	2	V6Z96_004968-T1	179.0	K06910	0.9964	0.9702	1	phosphatidylethanolamine-binding protein		-	Protease inhibitor (Tfs1)	Carboxypeptidase Y inhibitor	YEAST	27.2	88.6	PBP
+K06910	SOG007818.OG0007663	W72310	3	HCH54_006897-T1		K06689	0.293	0.773	0	ubiquitin-conjugating enzyme E2 D		-	Protease inhibitor (Tfs1)					
+K06910	SOG007818.OG0007663	eAF1023	3	ACX4JU_008258-T1		K06689	0.293	0.773	0	ubiquitin-conjugating enzyme E2 D		-	Protease inhibitor (Tfs1)					
+K06910	SOG007818.OG0007663	eAF1090	3	ACX4JW_008291-T1		K06689	0.293	0.773	0	ubiquitin-conjugating enzyme E2 D		-	Protease inhibitor (Tfs1)					
+K06910	SOG007818.OG0007663	eAF1436	3	ACX4JV_008095-T1		K06689	0.293	0.773	0	ubiquitin-conjugating enzyme E2 D		-	Protease inhibitor (Tfs1)					
+K06910	SOG007818.OG0007663	eAF1560	3	ACX4JX_008127-T1		K06689	0.293	0.773	0	ubiquitin-conjugating enzyme E2 D		-	Protease inhibitor (Tfs1)					
