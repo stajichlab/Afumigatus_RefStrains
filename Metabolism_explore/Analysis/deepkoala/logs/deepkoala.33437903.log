@@ -1,0 +1,13 @@
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+[deepkoala_batch 18:44:20] 16 genomes, 168385 proteins, 56972 distinct sequences, read in 1 s
+/opt/deepkoala/deepkoala/infer.py:140: UserWarning: Missing descriptions for 16 model KO(s) in /opt/deepkoala/resources/202612/ko_description.csv: K29325, K29326, K29344, K29345, K29351, K29353, K29382, K29383, K29384, K29385, ... (6 more). Single-KO descriptions will be blank; missing compound components will be marked [description unavailable].
+  label_descriptions = load_label_descriptions(
+CUDA preset gt32: total 79.25 GiB, free 78.74 GiB, budget 51.20 GiB (includes 0.75 GiB CUDA allowance); batch <= 512, padded residues <= 3912268. OOM splitting enabled; singleton fallback=error.
+Inference Progress: 0it [00:00, ?it/s]Inference Progress: 1it [00:00,  2.91it/s]Inference Progress: 2it [00:00,  2.62it/s]Inference Progress: 3it [00:01,  2.68it/s]Inference Progress: 4it [00:01,  2.77it/s]Inference Progress: 5it [00:01,  2.46it/s]Inference Progress: 6it [00:02,  2.48it/s]Inference Progress: 7it [00:02,  2.40it/s]Inference Progress: 8it [00:04,  1.18it/s]Inference Progress: 9it [00:04,  1.41it/s]Inference Progress: 10it [00:05,  1.66it/s]Inference Progress: 11it [00:05,  1.81it/s]Inference Progress: 12it [00:06,  1.98it/s]Inference Progress: 13it [00:06,  2.12it/s]Inference Progress: 14it [00:06,  2.34it/s]Inference Progress: 14it [00:06,  2.03it/s]
+Processed 56972 sequences, annotated 20165.
+[deepkoala_batch 18:44:37] predicted in 16 s
+[deepkoala_batch 18:44:37] total 18 s
+genomes	proteins	unique	release	device	predict_s	total_s
+16	168385	56972	202612	cuda	16.3	18.1
