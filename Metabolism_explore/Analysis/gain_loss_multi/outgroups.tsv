@@ -1,0 +1,12 @@
+code	species	strain	bfd_dir	assembly	tier
+Afis	Aspergillus fischeri	NRRL 181	Aspergillus_fischeri_NRRL_181	GCF_000149645.3	close
+Anov	Aspergillus novofumigatus	IBT 16806	Aspergillus_novofumigatus_IBT_16806	GCF_002847465.1	close
+Auda	Aspergillus udagawae	IFM 46973	Aspergillus_udagawae_IFM_46973	GCF_001078395.1	close
+Alen	Aspergillus lentulus	IFM 58399	Aspergillus_lentulus_IFM_58399	GCF_010724455.1	close
+Afel	Aspergillus felis	FM324	Aspergillus_felis_FM324	GCA_016413765.1	close
+Afuf	Aspergillus fumigatiaffinis	Af10110	Aspergillus_fumigatiaffinis_Af10110	GCA_056747335.1	close
+Acla	Aspergillus clavatus	NRRL 1	Aspergillus_clavatus_NRRL_1	GCF_000002715.2	deep
+Ater	Aspergillus terreus	NIH2624	Aspergillus_terreus_NIH2624	NA	deep
+Anid	Aspergillus nidulans	FGSC A4	Aspergillus_nidulans_FGSC_A4	NA	deep
+Anig	Aspergillus niger	CBS 513.88	Aspergillus_niger	GCF_000002855.4	deep
+Afla	Aspergillus flavus	NRRL3357	Aspergillus_flavus_NRRL3357	NA	deep
